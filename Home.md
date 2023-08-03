@@ -15,4 +15,6 @@ if camera has 2 sets of intrinsics, please call them 'cameraParams_distored' & '
 ### Still to be added
 * reprocess grid if we don't like it
 * include DEM into grid
+* save images and send to email
+
 
