@@ -13,8 +13,6 @@ if camera has 2 sets of intrinsics, please call them 'cameraParams_distored' & '
 * local or world grid coordinates - including lat/long of origin, cross-shore and alongshore distance of domain, angle and dxdy
 
 ### Still to be added
-* reprocess grid if we don't like it
 * include DEM into grid
-* save images and send to email
 
 
