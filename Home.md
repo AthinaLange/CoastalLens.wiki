@@ -6,11 +6,8 @@ This is based on the [CIRN Qualitative Coastal Imaging Toolbox](https://github.c
 * [ffmpeg](https://www.ffmpeg.org/)
 * [exiftool](https://exiftool.org/)
 
-### Data input requirements: 
-* cameraParam - calibrated camera intrinsics in .mat file (Matlab Toolbox is recommended)
-if camera has 2 sets of intrinsics, please call them 'cameraParams_distored' & 'cameraParams_undistored'.
-* frame rate to be processed
-* local or world grid coordinates - including lat/long of origin, cross-shore and alongshore distance of domain, angle and dxdy
+### User input requirements: 
+ see [Data Input](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Data-input)
 
 ### Still to be added
 * include DEM into grid
