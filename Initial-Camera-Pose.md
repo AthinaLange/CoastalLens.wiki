@@ -1,0 +1,1 @@
+ From camera meta data and airborne-LiDAR survey, determine initial camera pose. 
