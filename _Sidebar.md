@@ -7,7 +7,6 @@
    - [extract_images]
 - [Sub-Function Descriptions]
    - [user_input_products]
-   - [define_product_type]
    - [get_noaa_lidar]
    - [get_local_lidar]
    - [get_local_sfm]
@@ -29,7 +28,6 @@
 [extract_images]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/extract_images
 [Sub-Function Descriptions]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/Sub%E2%80%90Function-Descriptions
 [user_input_products]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/user_input_products
-[define_product_type]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/define_product_type
 [get_noaa_lidar]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/get_noaa_lidar
 [get_local_lidar]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/get_local_lidar
 [get_local_sfm]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/get_local_sfm
