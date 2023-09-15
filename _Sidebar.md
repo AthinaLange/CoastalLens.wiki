@@ -1,6 +1,6 @@
 # UAV automated rectification toolbox
-* Overview
-* Purpose
+[[Overview]]
+[[Purpose]]
 * [Workflow] [workflow]
 * Script Descriptions
 * Scripts Descriptions: get_user_input
