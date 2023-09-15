@@ -2,7 +2,7 @@
 - [Overview]
 - [Purpose]
 - [Workflow]
-- [Script Descriptions]
+- Script Descriptions
    - [get_user_input]
    - [extract_images]
 - [Sub-Function Descriptions]
