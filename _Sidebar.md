@@ -1,9 +1,9 @@
 # UAV automated rectification toolbox
-* [Overview] [overview]
-* [Purpose] [purpose]
+* Overview
+* Purpose
 * [Workflow] [workflow]
-* [Script Descriptions] [scripts]
-* [Scripts Descriptions: get_user_input] [get_user_input]
+* Script Descriptions
+* Scripts Descriptions: get_user_input
 * [Scripts Descriptions: extract_images] [extract_images]
 * [Sub-Function Descriptions] [subscripts]
 * [Sub-Function Descriptions: get_noaa_lidar] [get_noaa_lidar]
