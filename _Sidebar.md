@@ -2,10 +2,10 @@
 - [Overview]
 - [Purpose]
 - [Workflow]
-- Script Descriptions
+- [Script Descriptions]
    - [get_user_input]
    - [extract_images]
-- Sub-Function Descriptions
+- [Sub-Function Descriptions]
    - [get_noaa_lidar]
 - [Equations & Coordinate System Definitions]
 - [References]
