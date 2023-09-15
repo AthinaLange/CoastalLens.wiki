@@ -1,4 +1,4 @@
-# [extract_images.m] https://github.com/AthinaLange/UAV_automated_rectification/blob/main/CODES/extract_images.m
+[extract_images.m] (https://github.com/AthinaLange/UAV_automated_rectification/blob/main/CODES/extract_images.m)
 
 - for each day and flight:
     - for each extraction frame rate:
