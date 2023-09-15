@@ -1,7 +1,7 @@
 # UAV automated rectification toolbox
-- [[Overview]]
-- [[Purpose]]
-* [Workflow] [workflow]
+- [Overview]
+- [Purpose]
+- [Workflow]
 * Script Descriptions
 * Scripts Descriptions: get_user_input
 * [Scripts Descriptions: extract_images] [extract_images]
