@@ -2,8 +2,8 @@
 - [Overview]
 - [Purpose]
 - [Workflow]
-* Script Descriptions
-* Scripts Descriptions: get_user_input
+- [Script Descriptions]
+   - [get_user_input]
 * [Scripts Descriptions: extract_images] [extract_images]
 * [Sub-Function Descriptions] [subscripts]
 * [Sub-Function Descriptions: get_noaa_lidar] [get_noaa_lidar]
