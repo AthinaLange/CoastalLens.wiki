@@ -1,14 +1,14 @@
 # UAV automated rectification toolbox
-- [Overview]
-- [Purpose]
-- [Workflow]
+- Overview
+- Purpose
+- Workflow
 - Script Descriptions
    - [get_user_input]
    - [extract_images]
-- [Sub-Function Descriptions]
+- Sub-Function Descriptions
    - [get_noaa_lidar]
-- [Equations & Coordinate System Definitions]
-- [References]
+- Equations & Coordinate System Definitions
+- References
 
 
 
