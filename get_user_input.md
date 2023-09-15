@@ -1,4 +1,4 @@
-[user_input_dtaa](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/CODES/user_input_data.m)
+[user_input_data.m](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/CODES/user_input_data.m)
 
 - confirm that you get test email
 - for every hover day folder repeat process:
