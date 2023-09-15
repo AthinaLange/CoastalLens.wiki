@@ -1,18 +1,18 @@
 # UAV automated rectification toolbox
-- Overview
-- Purpose
-- Workflow
+- [Overview]
+- [Purpose]
+- [Workflow]
 - Script Descriptions
    - [get_user_input]
    - [extract_images]
 - Sub-Function Descriptions
    - [get_noaa_lidar]
-- Equations & Coordinate System Definitions
-- References
+- [Equations & Coordinate System Definitions]
+- [References]
 
 
 
-[Pverview]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/Overview
+[Overview]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/Overview
 [Purpose]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/Purpose
 [Workflow]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/Workflow
 [Script Descriptions]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/Script-Descriptions
