@@ -5,6 +5,8 @@
 - [Script Descriptions]
    - [get_user_input]
    - [extract_images]
+   - [run_extrinsics]
+   - [get_products]
 - [Sub-Function Descriptions]
    - [user_input_products]
    - [get_noaa_lidar]
@@ -13,6 +15,8 @@
    - [select_pointcloud_gcp]
    - [select_survey_gcp]
    - [select_target_gcp]
+   - [CIRN2MATLAB]
+   - [get_coarse_pose_estimation]
 - [Equations & Coordinate System Definitions]
 - [References]
 
@@ -24,6 +28,8 @@
 [Script Descriptions]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/Script-Descriptions
 [get_user_input]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/get_user_input
 [extract_images]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/extract_images
+[run_extrinsics]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/run_extrinsics
+[get_products]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/get_products
 [Sub-Function Descriptions]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/Sub%E2%80%90Function-Descriptions
 [user_input_products]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/user_input_products
 [get_noaa_lidar]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/get_noaa_lidar
