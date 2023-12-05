@@ -38,5 +38,7 @@
 [select_pointcloud_gcp]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/select_pointcloud_gcp
 [select_survey_gcp]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/select_survey_gcp
 [select_target_gcp]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/select_target_gcp
+[CIRN2MATLAB]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/CIRN2MATLAB
+[get_coarse_pose_estimation]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/get_coarse_pose_estimation
 [Equations & Coordinate System Definitions]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/Equations-&-Coordinate-System-Definitions
 [References]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/References
