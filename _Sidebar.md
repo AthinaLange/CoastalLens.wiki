@@ -3,7 +3,7 @@
 - [Purpose]
 - [Workflow]
 - [Script Descriptions]
-   - [input_day_flight_dara]
+   - [input_day_flight_data]
    - [extract_images_from_UAV]
    - [run_extrinsics]
    - [get_products]
