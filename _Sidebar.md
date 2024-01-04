@@ -28,11 +28,13 @@
 [Purpose]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/Purpose
 [Workflow]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/Workflow
 [Script Descriptions]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/Script-Descriptions
-[get_user_input]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/get_user_input
-[extract_images]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/extract_images
+[input_day_flight_data]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/input_day_flight_data
+[extract_images_from_UAV]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/extract_images_from_UAV
 [run_extrinsics]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/run_extrinsics
 [get_products]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/get_products
 [Sub-Function Descriptions]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/Sub%E2%80%90Function-Descriptions
+[extract_images]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/extract_images
+[combine_images]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/combine_images
 [user_input_products]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/user_input_products
 [get_noaa_lidar]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/get_noaa_lidar
 [get_local_survey]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/get_local_survey
