@@ -44,28 +44,28 @@ Define cross-shore transect.
 <td> 'xTransect'</td></tr>
 
 <tr class="even"><td> </td><td><code>frameRate</code> (double) </td>
-<td> frame rate of product (Hz) </td></tr>
+<td> Frame rate of product (Hz) </td></tr>
 
 <tr class="odd"><td> </td><td><code>lat</code> (double)</td>
-<td> latitude of origin grid </td></tr>
+<td> Latitude of origin grid </td></tr>
 
 <tr class="even"><td> </td><td><code>lon</code> (double)</td>
-<td> longitude of origin grid </td></tr>
+<td> Longitude of origin grid </td></tr>
 
 <tr class="odd"><td> </td><td><code>angle</code> (double)</td>
-<td> shorenormal angle of origin grid (deg CW from North) </td></tr>
+<td> Shorenormal angle of origin grid (deg CW from North) </td></tr>
 
 <tr class="odd"><td> </td><td><code>xlim </code> (double)</td>
-<td>cross-shore limits (+ is offshore of origin) (m)</td></tr>
+<td> Cross-shore limits (+ is offshore of origin) (m)</td></tr>
 
 <tr class="even"><td> </td><td><code>dx</code> (double)</td>
 <td> Cross-shore resolution (m) </td></tr>
 
 <tr class="odd"><td> </td><td><code>y</code> (double) </td>
-<td> Along-shore distance from origin (m). Used for transects. </td></tr>
+<td> Along-shore distance from origin (+ is to the right of the origin looking offshore) (m). </td></tr>
 
 <tr class="even"><td> </td><td><code>z</code> (double)</td>
-<td> Elevation (m in standard reference f rame). Can be NaN (will be projected to 0), tide level or DEM. </td></tr>
+<td> Elevation (m in standard reference frame). Can be NaN (will be projected to 0), tide level or DEM. </td></tr>
 
 
 </tbody>
