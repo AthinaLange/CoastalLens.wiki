@@ -19,7 +19,7 @@
    - [define_grid]
    - [plot_xtransects]
    - [define_xtransect]
-   - [plot_ytransect]
+   - [plot_ytransects]
    - [define_ytransect]
    - [extract_images]
    - [combine_images]
@@ -55,7 +55,7 @@
 [define_grid]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/define_grid
 [plot_xtransects]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/plot_xtransects
 [define_xtransect]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/define_xtransect
-[plot_ytransect]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/plot_ytransect
+[plot_ytransects]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/plot_ytransects
 [define_ytransect]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/define_ytransect
 [extract_images]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/extract_images
 [combine_images]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/combine_images
