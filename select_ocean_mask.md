@@ -1,6 +1,6 @@
 Create binary mask between two selected edge points - suitable for removing the ocean from oblique coastal imagery
 ## Syntax
-           [mask] = select_ocean_mask(I)
+    [mask] = select_ocean_mask(I)
 
 ## Description
 ### Arguments
