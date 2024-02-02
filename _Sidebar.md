@@ -29,9 +29,9 @@
    - [plot_panorama]
    - [getCoords]
    - [select_data_from_text_file]
-   - []
-   - []
-   - []
+   - [load_pointcloud]
+   - [select_pointcloud_scp]
+   - [select_pcshow_point]
 - [Equations & Coordinate System Definitions]
 - [References]
 
@@ -67,6 +67,8 @@
 [plot_panorama]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/plot_panorama
 [getCoords]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/getCoords
 [select_data_from_text_file]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/select_data_from_text_file
-
+[load_pointcloud]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/load_pointcloud
+[select_pointcloud_scp]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/select_pointcloud_scp
+[select_pcshow_point]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/select_pcshow_point
 [Equations & Coordinate System Definitions]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/Equations-&-Coordinate-System-Definitions
 [References]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/References
