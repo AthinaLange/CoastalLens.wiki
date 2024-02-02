@@ -10,7 +10,7 @@ Plot ytransects on oblique image.
 <tbody>
 
 <tr class="odd"><td><code>Products</code> (structure)</td>
-<td> Single Products object. All necessary variables given in <code>define_grid</code> </td></tr>
+<td> Single Products object. All necessary variables given in <code>define_ytransects</code> </td></tr>
 <tr class="even"><td><code>I</code> (uint8 image)</td>
 <td> Oblique image</td></tr>
 <tr class="odd"><td><code>intrinsics</code> (cameraIntrinsics)</td>
