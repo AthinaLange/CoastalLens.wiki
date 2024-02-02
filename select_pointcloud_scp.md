@@ -6,4 +6,4 @@
 
 
 ### Function Dependencies
-`select_pc_show`
+`select_pcshow_point`
