@@ -1,6 +1,6 @@
 select_timezone returns timezone from user selection (based on MATLAB timezones)
 ## Syntax
-         [timezone] = select_timezone
+[timezone] = select_timezone
 ## Description
 
 ### Args
@@ -22,6 +22,10 @@ Can be used to define the timezone of a MATLAB datetime variable: datetime_varia
 See [MATLAB timezones](https://www.mathworks.com/help/matlab/ref/timezones.html) for list of
 timezones.
 
+## Example 1
+    [timezone] = select_timezone;
+    datetime('now', 'TimeZone', timezone)
+ 
 
 ## Citation Info 
 github.com/AthinaLange/UAV_automated_rectification <br/>
