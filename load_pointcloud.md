@@ -17,13 +17,6 @@ Load in user-selected pointcloud (from .las file).
 </tbody>
 </table>
 
-## Example 1
-    I = readimage('DATA/20211215_Torrey/01/DJI_0001.JPG');
-    [mask] = select_ocean_mask(I);
-    [I_mask] = apply_binary_mask(I, mask);
-    figure
-    image(I_mask)
-
 
 ## Citation Info 
 github.com/AthinaLange/UAV_automated_rectification <br/>
