@@ -1,6 +1,6 @@
-Plot grid points on oblique image.
+Plot xtransects on oblique image.
 ## Syntax
-    plot_grid(Products, I, intrinsics, worldPose)
+    plot_xtransects(Products, I, intrinsics, worldPose)
 ## Description
 
 ### Args
@@ -10,7 +10,7 @@ Plot grid points on oblique image.
 <tbody>
 
 <tr class="odd"><td><code>Products</code> (structure)</td>
-<td> Single Products object. All necessary variables given in <code>define_grid</code> </td></tr>
+<td> Single Products object. All necessary variables given in <code>define_xtransect</code> </td></tr>
 <tr class="even"><td><code>I</code> (uint8 image)</td>
 <td> Oblique image</td></tr>
 <tr class="odd"><td><code>intrinsics</code> (cameraIntrinsics)</td>
@@ -29,7 +29,7 @@ Plot grid points on oblique image.
 `ll_to_utm`
 
 ## Example 1
-    plot_grid(Products(1), R.I, R.intrinsics, R.worldPose)
+    plot_xtransects(Products(1), R.I, R.intrinsics, R.worldPose)
  
 
 ## Citation Info 
