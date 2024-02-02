@@ -1,10 +1,34 @@
-[select_target_gcp.m](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/CODES/helperFunctions/select_target_gcp.m)
+Select corresponding coordinates for the targets that were chosen in select_image_gcp
+## Syntax
+    [target_gcp] = select_target_gcp
 
-- Load in gps locations of GCP targets.
-  Format: 1 Eastings Northings Elevation
-- Select the targets that were found in [select_image_gcp.m](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/CODES/helperFunctions/select_image_gcp.m)
-- Image gcps can be moved around if necessary. 
+## Description
+### Arguments
 
+Format of data in data file: # Eastings Northings Elevation
+
+### Returns 
+<table>
+<colgroup><col width="25%" /><col width="75%" /></colgroup>
+<thead><tr class="header"><th>Variable</th><th>Description</th></tr></thead>
+<tbody>
+
+<tr class="odd"><td><code>target_gcp</code> (array)</td>
+<td>[2 x n] gcp coordinates for n points as pulled from text file</td></tr>
+
+</tbody>
+</table>
 
 ### Function Dependencies
 `select_data_from_text_file`
+
+## Citation Info 
+github.com/AthinaLange/UAV_automated_rectification <br/>
+Nov 2023; 
+
+
+
+
+
+
+
