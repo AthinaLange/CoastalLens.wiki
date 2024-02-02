@@ -17,7 +17,7 @@
    - [apply_binary_mask]
    - [plot_grid]
    - [define_grid]
-   - [plot_xtransect]
+   - [plot_xtransects]
    - [define_xtransect]
    - [plot_ytransect]
    - [define_ytransect]
@@ -53,7 +53,7 @@
 [apply_binary_mask]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/apply_binary_mask
 [plot_grid]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/plot_grid
 [define_grid]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/define_grid
-[plot_xtransect]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/plot_xtransect
+[plot_xtransects]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/plot_xtransects
 [define_xtransect]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/define_xtransect
 [plot_ytransect]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/plot_ytransect
 [define_ytransect]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/define_ytransect
