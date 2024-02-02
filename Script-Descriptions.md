@@ -13,7 +13,7 @@
 </thead>
 <tbody>
 <tr class="odd">
-<td><code> [UAV_rectification](https://github.com/AthinaLange/UAV_automated_rectification/wiki/input_day_flight_data) </code></td>
+<td><code> UAV_rectification </code></td>
 <td>The main code. Used to rectify and generate data products for user-selected days. </td>
 </tr>
 <tr class="odd">
