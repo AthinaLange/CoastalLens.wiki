@@ -1,6 +1,6 @@
 select_timezone returns timezone from user selection (based on MATLAB timezones)
 ## Syntax
-[timezone] = select_timezone
+    [timezone] = select_timezone
 ## Description
 
 ### Args
