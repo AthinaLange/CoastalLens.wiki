@@ -14,6 +14,7 @@ Define cBathy-type grid
 
 </tbody>
 </table>
+ Angle: Shorenormal angle of the locally defined grid (CW from North)
 
 ### Returns 
 <table>
