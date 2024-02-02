@@ -28,7 +28,7 @@
    - [get_extrinsics_fd]
    - [plot_panorama]
    - [getCoords]
-   - []
+   - [select_data_from_text_file]
    - []
    - []
    - []
@@ -66,5 +66,7 @@
 [get_extrinsics_fd]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/get_extrinsics_fd
 [plot_panorama]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/plot_panorama
 [getCoords]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/getCoords
+[select_data_from_text_file]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/select_data_from_text_file
+
 [Equations & Coordinate System Definitions]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/Equations-&-Coordinate-System-Definitions
 [References]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/References
