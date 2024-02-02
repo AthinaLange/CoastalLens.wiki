@@ -6,6 +6,7 @@ Select corresponding coordinates for the targets that were chosen in select_imag
 ### Arguments
 
 Format of data in data file: # Eastings Northings Elevation
+Assumes target coordinates in world coordinates (UTM)
 
 ### Returns 
 <table>
