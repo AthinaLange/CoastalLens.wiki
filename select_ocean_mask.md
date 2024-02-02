@@ -1,0 +1,36 @@
+Create binary mask between two selected edge points - suitable for removing the ocean from oblique coastal imagery
+## Syntax
+           [mask] = select_ocean_mask(I)
+
+## Description
+### Arguments
+<table>
+<colgroup><col width="25%" /><col width="75%" /></colgroup>
+<thead><tr class="header"><th>Variable</th><th>Description</th></tr></thead>
+<tbody>
+
+<tr class="odd"><td><code>I</code> (uint8 image)</td>
+<td>Image to show where mask should be applied </td></tr>
+
+</tbody>
+</table>
+
+### Returns 
+<table>
+<colgroup><col width="25%" /><col width="75%" /></colgroup>
+<thead><tr class="header"><th>Variable</th><th>Description</th></tr></thead>
+<tbody>
+
+<tr class="odd"><td><code>mask</code> (logical matrix)</td>
+<td>binary mask covering area above user selected points (same dimensions as I)</td></tr>
+
+</tbody>
+</table>
+
+[select_ocean_mask.png](https://github.com/AthinaLange/UAV_automated_rectification/docs/select_ocean_mask.png)
+
+## Citation Info 
+github.com/AthinaLange/UAV_automated_rectification <br/>
+Nov 2023; 
+
+
