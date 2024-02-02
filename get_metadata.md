@@ -7,7 +7,7 @@
 ## Description
 ### Arguments
 <table>
-<colgroup><col width="20%" /><col width="80%" /></colgroup>
+<colgroup><col width="25%" /><col width="75%" /></colgroup>
 <thead><tr class="header"><th>Variable</th><th>Description</th></tr></thead>
 <tbody>
 
@@ -32,7 +32,7 @@
 
 ### Returns 
 <table>
-<colgroup><col width="20%" /><col width="80%" /></colgroup>
+<colgroup><col width="25%" /><col width="75%" /></colgroup>
 <thead><tr class="header"><th>Variable</th><th>Description</th></tr></thead>
 <tbody>
 
