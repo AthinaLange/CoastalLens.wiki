@@ -1,6 +1,6 @@
-Plot grid points on oblique image.
+Plot ytransects on oblique image.
 ## Syntax
-    plot_grid(Products, I, intrinsics, worldPose)
+    plot_ytransects(Products, I, intrinsics, worldPose)
 ## Description
 
 ### Args
@@ -29,7 +29,7 @@ Plot grid points on oblique image.
 `ll_to_utm`
 
 ## Example 1
-    plot_grid(Products(1), R.I, R.intrinsics, R.worldPose)
+    plot_ytransects(Products(1), R.I, R.intrinsics, R.worldPose)
  
 
 ## Citation Info 
