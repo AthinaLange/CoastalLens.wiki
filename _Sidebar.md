@@ -13,7 +13,7 @@
    - [select_survey_gcp]
    - [select_image_gcp]
    - [select_target_gcp]
-   - [define_ocean_mask]
+   - [select_ocean_mask]
    - [apply_binary_mask]
    - [plot_grid]
    - [define_grid]
@@ -49,7 +49,7 @@
 [select_survey_gcp]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/select_survey_gcp
 [select_image_gcp]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/select_image_gcp
 [select_target_gcp]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/select_target_gcp
-[define_ocean_mask]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/define_ocean_mask
+[select_ocean_mask]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/select_ocean_mask
 [apply_binary_mask]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/apply_binary_mask
 [plot_grid]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/plot_grid
 [define_grid]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/define_grid
