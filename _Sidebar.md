@@ -35,7 +35,7 @@
 
 
 
-[Overview]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/Overview
+[Overview]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/
 [Script Descriptions]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/Script-Descriptions
 [input_day_flight_data]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/input_day_flight_data
 [extract_images_from_UAV]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/extract_images_from_UAV
