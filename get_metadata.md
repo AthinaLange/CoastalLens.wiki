@@ -50,7 +50,7 @@ REQUIRES: exiftool installation (https://exiftool.org/)
 
 
 ## Citation Info 
-github.com/AthinaLange/UAV_automated_rectification
+github.com/AthinaLange/UAV_automated_rectification <br/>
 Nov 2023; 
 
 
