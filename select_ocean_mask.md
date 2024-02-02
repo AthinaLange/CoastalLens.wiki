@@ -27,6 +27,13 @@ Create binary mask between two selected edge points - suitable for removing the 
 </tbody>
 </table>
 
+## Example 1
+    I = readimage('DATA/20211215_Torrey/01/DJI_0001.JPG');
+    [mask] = select_ocean_mask(I);
+    [I_mask] = apply_binary_mask(I, mask);
+    figure
+    image(I_mask)
+
 ## Example of select_ocean_mask.m
 ![select_ocean_mask_example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/select_ocean_mask.png)
 
