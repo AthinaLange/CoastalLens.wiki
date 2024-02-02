@@ -59,59 +59,44 @@ Within the main script, 4 scripts will be run. These can be run independently fr
 <td><code>Products</code></td><td> </td>
 <td>Structure: Data Products (stored in *_Products_*Hz.mat)</td>
 </tr>
+<tr class="even"><td> </td><td><code>productType</code>(string)</td>
+<td> 'cBathy' , 'Timestack', 'yTransect'</td></tr>
 
-<tr class="even"><td> </td>
-<td><code>productType</code></td>
-<td> string: 'cBathy', 'Timestack', 'yTransect' </td>
-</tr>
-<tr class="odd"><td> </td>
-<td><code>type</code></td>
-<td> string: 'Grid', 'xTransect', 'yTransect' </td>
-</tr>
-<tr class="even"><td> </td>
-<td><code>frameRate</code></td>
-<td> frame rate of product (Hz) </td>
-</tr>
-<tr class="odd"><td> </td>
-<td><code>lat</code></td>
-<td> latitude of origin grid </td>
-</tr>
-<tr class="even"><td> </td>
-<td><code>lon</code></td>
-<td> longitude of origin grid </td>
-</tr>
-<tr class="odd"><td> </td>
-<td><code>angle</code></td>
-<td> shorenormal angle of origin grid (deg CW from North) </td>
-</tr>
-<tr class="even"><td> </td>
-<td><code>t</code></td>
-<td> datetime of images at given extraction rate in UTC. </td>
-</tr>
-<tr class="odd"><td> </td>
-<td><code>xlim / ylim</code></td>
-<td>cross-/along-shore limits (+ is offshore of origin / right of origin looking offshore) (m) </td>
-</tr>
-<tr class="even"><td> </td>
-<td><code>dx/dy</code></td>
-<td> Cross-/along-shore resolution (m) </td>
-</tr>
-<tr class="odd"><td> </td>
-<td><code>x / y</code></td>
-<td> Cross-/along-shore distance from origin (m). Used for transects. </td>
-</tr>
-<tr class="even"><td> </td>
-<td><code>z</code></td>
-<td> Elevation (m in standard reference frame). Can be NaN (will be projected to 0), tide level or DEM. </td>
-</tr>
-<tr class="odd"><td> </td>
-<td><code>localX / localY / localZ</code></td>
-<td> X,Y,Z coordinates of data product in local reference frame (m) </td>
-</tr>
-<tr class="even"><td> </td>
-<td><code>Irgb_2d</code></td>
-<td> Data product</td>
-</tr>
+<tr class="odd"><td> </td><td><code>type</code> (string)</td>
+<td> 'Grid', 'xTransect', 'yTransect' </td></tr>
+
+<tr class="even"><td> </td><td><code>frameRate</code> (double) </td>
+<td> frame rate of product (Hz) </td></tr>
+
+<tr class="odd"><td> </td><td><code>lat</code> (double)</td>
+<td> latitude of origin grid </td></tr>
+
+<tr class="even"><td> </td><td><code>lon</code> (double)</td>
+<td> longitude of origin grid </td></tr>
+
+<tr class="odd"><td> </td><td><code>angle</code> (double)</td>
+<td> shorenormal angle of origin grid (deg CW from North) </td></tr>
+
+<tr class="odd"><td> </td><td><code>xlim / ylim</code> (double)</td>
+<td>cross-/along-shore limits (+ is offshore of origin / right of origin looking offshore) (m)</td></tr>
+
+<tr class="even"><td> </td><td><code>dx/dy</code> (double)</td>
+<td> Cross-/along-shore resolution (m) </td></tr>
+
+<tr class="odd"><td> </td><td><code>x / y</code> (double) </td>
+<td> Cross-/along-shore distance from origin (m). Used for transects. </td></tr>
+
+<tr class="even"><td> </td><td><code>z</code> (double)</td>
+<td> Elevation (m in standard reference f rame). Can be NaN (will be projected to 0), tide level or DEM. </td></tr>
+
+<tr class="even"><td> </td><td><code>t</code></td>
+<td> datetime of images at given extraction rate in UTC. </td></tr>
+
+<tr class="odd"><td> </td><td><code>localX / localY / localZ</code></td>
+<td> X,Y,Z coordinates of data product in local reference frame (m) </td></tr>
+
+<tr class="even"><td> </td><td><code>Irgb_2d</code></td>
+<td> Data product</td></tr>
 
 </tbody>
 </table>
