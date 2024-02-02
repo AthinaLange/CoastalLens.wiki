@@ -1,6 +1,6 @@
 Choose data from text file
 ## Syntax
-         [selected_data] = select_data_from_text_file
+    [selected_data] = select_data_from_text_file
 ## Description
 Data must be comma-separated list in .txt file
 ### Args
