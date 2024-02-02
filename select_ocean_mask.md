@@ -27,7 +27,7 @@ Create binary mask between two selected edge points - suitable for removing the 
 </tbody>
 </table>
 
-[select_ocean_mask.png](https://github.com/AthinaLange/UAV_automated_rectification/docs/select_ocean_mask.png)
+![select_ocean_mask_example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/select_ocean_mask.png)
 
 ## Citation Info 
 github.com/AthinaLange/UAV_automated_rectification <br/>
