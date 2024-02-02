@@ -8,3 +8,110 @@ Current workflow code: [UAV_rectification_v01_2024.m](https://github.com/AthinaL
 Within the main script, 4 scripts will be run. These can be run independently from each other, but requires the directories and days to process that are user-specified at the beginning of the main script. Other scripts (_run_extrinsics.m_, _get_products.m_) require data that is generated and saved in _input_day_flight_data.m_, and won't execute without the data having been previously saved. 
 
 
+### Data Output
+<table>
+<colgroup>
+<col width="17%" />
+<col width="17%" />
+<col width="66%" />
+</colgroup>
+  
+<thead>
+<tr class="header">
+<th>Variable</th>
+<th> Fields </th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>R</code></td>
+<td> </td>
+<td>Structure: extrinsics information (stored in *_IOEO_*Hz.mat) </td>
+</tr>
+<tr class="even"><td> </td>
+<td><code>intrinsics</code></td>
+<td> cameraIntrinsics - from cameraCalibrator </td>
+</tr>
+<tr class="odd"><td> </td>
+<td><code>image_gcp</code></td>
+<td>[n x 2] ground control location in inital frame </td>
+</tr>
+<tr class="even"><td> </td>
+<td><code>world_gcp</code></td>
+<td>[n x 3] ground control location in world coordinate frame (x,y,z) </td>
+</tr>
+<tr class="even"><td> </td>
+<td><code>worldPose</code></td>
+<td>rigidtform3d object - world Pose of camera, based off ground control location</td>
+</tr>
+<tr class="odd"><td> </td>
+<td><code>mask</code></td>
+<td> mask over ocean region - used to speed up computational time </td>
+</tr>
+<tr class="odd"><td> </td>
+<td><code>extrinsics_2d</code></td>
+<td> projtform2d - 2d projective transformation of image. </td>
+</tr>
+
+  
+<tr class="odd">
+<td><code>Products</code></td><td> </td>
+<td>Structure: Data Products (stored in *_Products_*Hz.mat)</td>
+</tr>
+
+<tr class="even"><td> </td>
+<td><code>productType</code></td>
+<td> string: 'cBathy', 'Timestack', 'yTransect' </td>
+</tr>
+<tr class="odd"><td> </td>
+<td><code>type</code></td>
+<td> string: 'Grid', 'xTransect', 'yTransect' </td>
+</tr>
+<tr class="even"><td> </td>
+<td><code>frameRate</code></td>
+<td> frame rate of product (Hz) </td>
+</tr>
+<tr class="odd"><td> </td>
+<td><code>lat</code></td>
+<td> latitude of origin grid </td>
+</tr>
+<tr class="even"><td> </td>
+<td><code>lon</code></td>
+<td> longitude of origin grid </td>
+</tr>
+<tr class="odd"><td> </td>
+<td><code>angle</code></td>
+<td> shorenormal angle of origin grid (deg CW from North) </td>
+</tr>
+<tr class="even"><td> </td>
+<td><code>t</code></td>
+<td> datetime of images at given extraction rate in UTC. </td>
+</tr>
+<tr class="odd"><td> </td>
+<td><code>xlim / ylim</code></td>
+<td>cross-/along-shore limits (+ is offshore of origin / right of origin looking offshore) (m) </td>
+</tr>
+<tr class="even"><td> </td>
+<td><code>dx/dy</code></td>
+<td> Cross-/along-shore resolution (m) </td>
+</tr>
+<tr class="odd"><td> </td>
+<td><code>x / y</code></td>
+<td> Cross-/along-shore distance from origin (m). Used for transects. </td>
+</tr>
+<tr class="even"><td> </td>
+<td><code>z</code></td>
+<td> Elevation (m in standard reference frame). Can be NaN (will be projected to 0), tide level or DEM. </td>
+</tr>
+<tr class="odd"><td> </td>
+<td><code>localX / localY / localZ</code></td>
+<td> X,Y,Z coordinates of data product in local reference frame (m) </td>
+</tr>
+<tr class="even"><td> </td>
+<td><code>Irgb_2d</code></td>
+<td> Data product</td>
+</tr>
+
+</tbody>
+</table>
