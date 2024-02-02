@@ -1,6 +1,6 @@
 Apply a binary mask to image I and return masked image
 ## Syntax
-           [I_mask] = apply_binary_mask(I, mask)
+     [I_mask] = apply_binary_mask(I, mask)
 
 ## Description
 ### Arguments
