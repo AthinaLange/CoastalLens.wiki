@@ -14,6 +14,7 @@ Define cross-shore transect.
 
 </tbody>
 </table>
+ Angle: Shorenormal angle of the locally defined grid (CW from North)
 
 ### Returns 
 <table>
@@ -37,10 +38,10 @@ Define cross-shore transect.
 <td>Data Product </td></tr>
 
 <tr class="even"><td> </td><td><code>productType</code>(string)</td>
-<td> 'cBathy' , 'Timestack', 'yTransect'</td></tr>
+<td> 'Timestack'</td></tr>
 
 <tr class="odd"><td> </td><td><code>type</code> (string)</td>
-<td> 'Grid', 'xTransect', 'yTransect' </td></tr>
+<td> 'xTransect'</td></tr>
 
 <tr class="even"><td> </td><td><code>frameRate</code> (double) </td>
 <td> frame rate of product (Hz) </td></tr>
@@ -54,14 +55,14 @@ Define cross-shore transect.
 <tr class="odd"><td> </td><td><code>angle</code> (double)</td>
 <td> shorenormal angle of origin grid (deg CW from North) </td></tr>
 
-<tr class="odd"><td> </td><td><code>xlim / ylim</code> (double)</td>
-<td>cross-/along-shore limits (+ is offshore of origin / right of origin looking offshore) (m)</td></tr>
+<tr class="odd"><td> </td><td><code>xlim </code> (double)</td>
+<td>cross-shore limits (+ is offshore of origin) (m)</td></tr>
 
-<tr class="even"><td> </td><td><code>dx/dy</code> (double)</td>
-<td> Cross-/along-shore resolution (m) </td></tr>
+<tr class="even"><td> </td><td><code>dx</code> (double)</td>
+<td> Cross-shore resolution (m) </td></tr>
 
-<tr class="odd"><td> </td><td><code>x / y</code> (double) </td>
-<td> Cross-/along-shore distance from origin (m). Used for transects. </td></tr>
+<tr class="odd"><td> </td><td><code>y</code> (double) </td>
+<td> Along-shore distance from origin (m). Used for transects. </td></tr>
 
 <tr class="even"><td> </td><td><code>z</code> (double)</td>
 <td> Elevation (m in standard reference f rame). Can be NaN (will be projected to 0), tide level or DEM. </td></tr>
