@@ -28,7 +28,7 @@
 
 <tr class="odd"><td><code>find_file_format_id</code></td><td> <code>find_file_format_id</code> returns id of files (listed in table C) matching specified file format. </td></tr>
 
-<tr class="even"><td><code>get_extrinsics_fd</code></td><td>  </td></tr>
+<tr class="even"><td><code>get_extrinsics_fd</code></td><td><code>get_extrinsics_fd</code> returns 2D projective transformation between image frames using feature detection.  </td></tr>
 
 <tr class="odd"><td><code>get_metadata</code></td><td> <code>get_metadata</code> returns table C and saves .csv of metadata from images and videos. </td</tr>
 
