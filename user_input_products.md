@@ -1,4 +1,4 @@
-`user_input_products` returns structure with dimensions needed to construct cBathy-type grids, cross-shore and along-shore tra
+`user_input_products` returns structure with dimensions needed to construct cBathy-type grids, cross-shore and along-shore transects.
 ## Syntax
      [Products] = user_input_products
 ## Description
