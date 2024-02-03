@@ -56,7 +56,7 @@
 
 <tr class="even"><td><code>select_target_gcp</code></td><td>  <code>select_target_gcp</code> returns selected corresponding coordinates for the points that were chosen in <code>select_image_gcp</code>.</td></tr>
 
-<tr class="odd"><td><code>select_timezone</code></td><td> s<code>elect_timezone</code> returns timezone from user selection (based on MATLAB timezones) </td</tr>
+<tr class="odd"><td><code>select_timezone</code></td><td> <code>select_timezone</code> returns timezone from user selection (based on MATLAB timezones) </td</tr>
 
 <tr class="even"><td><code>user_input_products</code></td>
 <td>  </td></tr>
