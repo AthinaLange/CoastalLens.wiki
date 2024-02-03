@@ -45,9 +45,13 @@
 </tbody>
 </table>
 
+
+Allowed feature types: `SIFT`, `SURF`, `BRISK`, `ORB`, `KAZE`
+
 ### Function Dependencies
 `apply_binary_mask` <br/>
 `detectFeatures`
+
 
 ## Example 1
     intrinsics = cameraParams.Intrinsics;
