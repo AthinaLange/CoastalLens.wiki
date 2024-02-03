@@ -11,9 +11,9 @@ Choose GCP Locations in LiDAR/SfM survey
 
 <tr class="odd"><td><code>pc</code> (pointCloud)</td>
 <td> PointCloud to pull gcp points from</td></tr>
-<tr class="odd"><td><code>gcp_num</code> (double)</td>
+<tr class="even"><td><code>gcp_num</code> (double)</td>
 <td> number of gcp's to select in pointcloud </td></tr>
-<tr class="even"><td><code>main_fig</code> (figure handle)</td>
+<tr class="odd"><td><code>main_fig</code> (figure handle)</td>
 <td> figure handle where pointcloud willbe displayed and zoom area chosen </td></tr>
 <tr class="even"><td><code>zoom_fig</code> (figure handle)</td>
 <td> figure handle where zoomed in pointcloud will be displayed and point clicked </td></tr>
