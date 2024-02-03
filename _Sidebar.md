@@ -11,6 +11,7 @@
    - [define_grid]
    - [define_xtransect]
    - [define_ytransect]
+   - [detectFeatures]
    - [extract_images]
    - [find_file_format_id]
    - [get_extrinsics_fd]
@@ -59,6 +60,7 @@
 [define_ytransect]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/define_ytransect
 [extract_images]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/extract_images
 [combine_images]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/combine_images
+[detectFeatures]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/detectFeatures
 [get_extrinsics_fd]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/get_extrinsics_fd
 [plot_panorama]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/plot_panorama
 [getCoords]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/getCoords
