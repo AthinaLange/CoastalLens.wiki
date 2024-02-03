@@ -1,4 +1,4 @@
-select_image_gcp returns pixel coordinates of selected points in image.
+`select_image_gcp` returns pixel coordinates of selected points in image.
 ## Syntax
      [image_gcp] = select_image_gcp(I, image_fig)
 
