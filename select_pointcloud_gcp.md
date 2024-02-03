@@ -1,4 +1,4 @@
-Choose GCP Locations in LiDAR/SfM survey
+`select_pointcloud_gcp` returns world coordinates (from pointcloud) of selected points.
 ## Syntax
      [survey_gcp] = select_pointcloud_gcp(pc, gcp_num, main_fig, zoom_fig)
 
