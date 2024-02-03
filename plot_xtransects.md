@@ -1,4 +1,4 @@
-Plot xtransects on oblique image.
+plot_xtransects plots cross-shore transects on oblique image as specified output from `define_xtransect`.
 ## Syntax
     plot_xtransects(Products, I, intrinsics, worldPose)
 ## Description
