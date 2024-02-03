@@ -1,4 +1,4 @@
-Plot grid points on oblique image.
+plot_grid plots grid points on oblique image as specified output from `define_grid`.
 ## Syntax
     plot_grid(Products, I, intrinsics, worldPose)
 ## Description
