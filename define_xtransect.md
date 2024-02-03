@@ -1,4 +1,4 @@
-Define cross-shore transect.
+define_xtransect returns structure with dimensions needed for a cross-shore transect (timestack).
 ## Syntax
      [Product] = define_xtransect([lat lon angle])
 ## Description
