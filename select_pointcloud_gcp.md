@@ -32,7 +32,11 @@ Choose GCP Locations in LiDAR/SfM survey
 </tbody>
 </table>
 
-Passing the figure handles is necessary.
+### Function Dependencies
+`select_pc_show_point`
+
+Passing the figure handles is necessary. <br/>
+Option to save selected pointcloud points for future use. 
 
 ## Example 1
 Place rectangle box over the relevant region for a given GCP to downsample points. <br/>
