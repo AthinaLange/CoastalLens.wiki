@@ -1,4 +1,4 @@
-plot_panorama returns a panorama image from image sequence and corresponding extrinsics.
+`plot_panorama` returns a panorama image from image sequence and corresponding extrinsics.
 ## Syntax
      [panorama] = plot_panorama(images, intrinsics, extrinsics)
 ## Description
