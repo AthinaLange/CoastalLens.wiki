@@ -28,7 +28,7 @@ Choose GCP Locations in LiDAR/SfM survey
 <tbody>
 
 <tr class="odd"><td><code>survey_gcp</code> (double)</td>
-<td> survey_gcp (array) : [3 x n] gcp coordinates for n points in pointcloud coordinate system </td></tr>
+<td> [3 x n] gcp coordinates for n points in pointcloud coordinate system </td></tr>
 </tbody>
 </table>
 
