@@ -22,6 +22,8 @@
 
 <tr class="odd"><td><code>define_ytransect</code></td><td>  <code>define_ytransect</code> returns structure with dimensions needed for an  along-shore transect.</td></tr>
 
+<tr class="odd"><td><code>detectFeatures</code></td><td>  <code>detectFeatures</code> returns method-specified feature points in image. </td></tr>
+
 <tr class="even"><td><code>extract_images</code></td><td> <code>extract_images</code> extracts images from given data files at specified frame rate </td></tr>
 
 <tr class="odd"><td><code>find_file_format_id</code></td><td> <code>find_file_format_id</code> returns id of files (listed in table C) matching specified file format. </td></tr>
