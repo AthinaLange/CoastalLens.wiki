@@ -28,8 +28,6 @@ Choose GCP Coordinates in Image
 </tbody>
 </table>
 
-### Function Dependencies
-`select_pc_show_point`
 
 Passing the figure handles is necessary. <br/>
 
