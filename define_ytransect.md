@@ -1,4 +1,4 @@
-define_ytransect returns structure with dimensions needed for an along-shore transect.
+`define_ytransect` returns structure with dimensions needed for an along-shore transect.
 ## Syntax
      [Product] = define_ytransect([lat lon angle])
 ## Description
