@@ -1,4 +1,4 @@
- Returns id of files (listed in table) matching specified file format.
+ find_file_format_id returns id of files (listed in table C) matching specified file format.
 
 ## Syntax
     [id] = find_file_format_id(C, file_format = 'JPG')
