@@ -1,4 +1,4 @@
-Get (x,y,z) world coordinates from Products
+getCoords returns the (x,y,z) world coordinates for the dimensions specified in Products.
 ## Syntax
     [xyz] = getCoords(Products)
 ## Description
