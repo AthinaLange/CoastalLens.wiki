@@ -1,4 +1,4 @@
-apply_binary_mask returns a masked image.
+`apply_binary_mask` returns a masked image.
 ## Syntax
      [I_mask] = apply_binary_mask(I, mask)
 
