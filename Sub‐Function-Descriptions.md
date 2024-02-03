@@ -58,8 +58,7 @@
 
 <tr class="odd"><td><code>select_timezone</code></td><td> <code>select_timezone</code> returns timezone from user selection (based on MATLAB timezones) </td</tr>
 
-<tr class="even"><td><code>user_input_products</code></td>
-<td>  </td></tr>
+<tr class="even"><td><code>user_input_products</code></td><td> <code>user_input_products</code> returns structure with dimensions needed to construct cBathy-type grids, cross-shore and along-shore transects. </td></tr>
 
 
 </tbody>
