@@ -46,7 +46,7 @@
 <tr class="odd"><td><code>define_grid</code></td>
 <td>  </td></tr>
 
-<tr class="even"><td><code><plot_xtransects/code></td>
+<tr class="even"><td><code>plot_xtransects</code></td>
 <td>  </td></tr>
 
 <tr class="odd"><td><code>define_xtransect</code></td>
