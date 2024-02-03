@@ -26,7 +26,7 @@
 <td> find_file_format_id returns id of files (listed in table C) matching specified file format. </td></tr>
 
 <tr class="odd"><td><code>select_survey_gcp</code></td>
-<td>   select_survey_gcp returns world coordinates (from pointcloud) and pixel coordinates of selected poinys in image.</td></tr>
+<td>   select_survey_gcp returns world coordinates (from pointcloud) and pixel coordinates of selected points in image.</td></tr>
 
 <tr class="even"><td><code>select_image_gcp</code></td>
 <td> select_image_gcp returns pixel coordinates of selected points in image. </td></tr>
