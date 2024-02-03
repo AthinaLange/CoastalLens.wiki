@@ -1,4 +1,4 @@
-define_grid returns structure with dimensions needed for a cBathy-type grid.
+`define_grid` returns structure with dimensions needed for a cBathy-type grid.
 ## Syntax
      [Product] = define_grid([lat lon angle])
 ## Description
