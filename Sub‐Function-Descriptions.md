@@ -41,19 +41,19 @@
 <td>  apply_binary_mask returns a masked image. </td></tr>
 
 <tr class="even"><td><code>plot_grid</code></td>
-<td>  </td></tr>
+<td>  plot_grid plots grid points on oblique image as specified output from <code>define_grid</code>.</td></tr>
 
 <tr class="odd"><td><code>define_grid</code></td>
 <td> define_grid returns structure with dimensions needed for a cBathy-type grid. </td></tr>
 
 <tr class="even"><td><code>plot_xtransects</code></td>
-<td>  </td></tr>
+<td>  plot_xtransects plots cross-shore transects on oblique image as specified output from <code>define_xtransect</code>.</td></tr>
 
 <tr class="odd"><td><code>define_xtransect</code></td>
 <td> define_xtransect returns structure with dimensions needed for a  cross-shore transect (timestack). </td></tr>
 
 <tr class="even"><td><code>plot_ytransects</code></td>
-<td>  </td></tr>
+<td>  plot_ytransects plots along-shore transects on oblique image as specified output from <code>define_ytransect</code>.</td></tr>
 <tr class="odd"><td><code>define_ytransect</code></td>
 <td>  define_ytransect returns structure with dimensions needed for an  along-shore transect.</td></tr>
 
@@ -80,6 +80,6 @@
 <td> select_pointcloud_gcp returns world coordinates (from pointcloud) of selected points. </td></tr>
 
 <tr class="even"><td><code>select_pcshow_point</code></td>
-<td>  </td></tr>
+<td>  select_pcshow_point returns world coordinates of point selected in pointcloud.</td></tr>
 </tbody>
 </table>
