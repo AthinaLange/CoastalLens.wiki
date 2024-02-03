@@ -1,4 +1,4 @@
-extract_images extracts images from given data files at specified frame rate
+`extract_images` extracts images from given data files at specified frame rate
 
 ## Syntax
     extract_images(data_files)
