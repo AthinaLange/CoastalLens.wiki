@@ -1,4 +1,4 @@
-Plot ytransects on oblique image.
+plot_ytransects plots along-shore transects on oblique image as specified output from `define_ytransect`.
 ## Syntax
     plot_ytransects(Products, I, intrinsics, worldPose)
 ## Description
