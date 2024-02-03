@@ -1,4 +1,4 @@
-select_timezone returns timezone from user selection (based on MATLAB timezones)
+`select_timezone` returns timezone from user selection (based on MATLAB timezones)
 ## Syntax
     [timezone] = select_timezone
 ## Description
