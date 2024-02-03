@@ -1,4 +1,4 @@
-Combine image sequence from multiple folders
+combine_images combines images in sequence from multiple folders given in data_files.
 
 ## Syntax
     combine_images(data_files)
