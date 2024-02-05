@@ -25,8 +25,9 @@
 <tr class="odd"><td><code>mov_id</code> (array)</td><td> </td>
 <td> list of ids that match videos (MOV, MP4, TS) in metadata table (from find_file_format_id) </td></tr>
 
+
 <tr class="odd"><td><code>R</code> (structure)</td><td> </td>
-<td>extrinsics & intrinsics information (stored in *_IOEO_*Hz.mat) </td></tr>
+<td>flight-specific extrinsics & intrinsics information (stored in *_IOEO.mat) </td></tr>
 
 <tr class="even"><td> </td><td><code>intrinsics</code>(cameraIntrinsics)</td>
 <td> camera intrinsic as calibrated in the cameraCalibrator tool</td></tr>
@@ -48,7 +49,7 @@
 <tbody>
 
 <tr class="odd"><td><code>R</code> (structure)</td><td> </td>
-<td>extrinsics & intrinsics information (stored in *_IOEO_*Hz.mat) </td></tr>
+<td>extraction rate specific extrinsics & intrinsics information (stored in *_IOEO_*Hz.mat) </td></tr>
 
 <tr class="even"><td> </td><td><code>intrinsics</code>(cameraIntrinsics)</td>
 <td> camera intrinsic as calibrated in the cameraCalibrator tool</td></tr>
