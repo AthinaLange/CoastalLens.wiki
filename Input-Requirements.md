@@ -23,8 +23,9 @@ If you have both a distorted and undistorted version, know which to use for whic
 Either 
 * download and install [exiftool](https://exiftool.org) OR 
 * have metadata in .csv file. <br/>
-Including a csv file avoids having to install exiftool. 
-<br/>
+
+Including a csv file avoids having to install exiftool. <br/>
+
 .csv file must be named `YYYYMMDD_Location_Flight#.csv` <br/>
 Each image/video file in separate row. <br/>
 Requires: FileName, CreateData and Duration headers. <br/>
