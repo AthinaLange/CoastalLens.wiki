@@ -48,20 +48,27 @@ Please submit a pull request or open an issue if you find an additional file ext
 
 ## GCP
 In order to obtain the inital position and orientation of the camera (worldPose), we use the correspondance between 3D world coordinates to their 2D image coordinate counterpart. [`estworldpose`](https://www.mathworks.com/help/vision/ref/estworldpose.html)  solves the perspective-n-point (PnP) proble using the perspective-three-point (P3P) algorithm. <br/>
-This algorithm requires at least 4 known points. 
+This algorithm requires at least 4 known points. <br/>
+
+Currently, there are 2 ways to obtain the 3D-2D correspondence points:
+* from a pointcloud, e.g. a LiDAR or Structure-from-Motion (SfM) survey
+* from points within the field of view that have known GPS coordinates.  <br/>
+
+All coordinates must be in the same coordinate reference frame as the defined origin used in `Products`.
 
 ### LiDAR/SfM
 
 
 ### GPS coordinates in text file
-GCP world coordinates can be obtained from a comma-separated text file and user-selection. <br/>
+These points can be targets that have been GPS'd in the field (same as the GCP points in the [CIRN QCIT](https://github.com/Coastal-Imaging-Research-Network/CIRN-Quantitative-Coastal-Imaging-Toolbox/wiki/3.-Script-Descriptions:-B_gcpSelection)) OR known buildings/objects that are fixed and have GPS'd before. <br/>
+GCP world coordinates can be obtained from a comma-separated text file (saved as `gps_northings.txt`) and user-selection. <br/>
 1. User selects the .txt file where coordinates are stored. 
 2. User selects the GCP coordinates that were chosen. 
 
-GCP coordinates must be given as #, Eastings, Northings, Elevation.
-When selecting GCP in image, please do it in 
+GCP coordinates must be given as #, Eastings, Northings, Elevation. <br/>
+When selecting GCP in the image, please do it in sequential order of the text file (e.g click GCP in order # 1,4,6,7, not in order # 1,7,6,4)
 
-![select_target_gcp example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/select_target_gcp_example.png)
+!<img src="https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/select_target_gcp_example.png" width="500">
 
 
 ### MATLAB v2022a or lower
