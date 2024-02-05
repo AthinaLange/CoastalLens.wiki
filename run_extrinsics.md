@@ -60,6 +60,9 @@
 <tr class="odd"><td> </td><td><code>Feature_Method</code>(string)</td>
 <td> Feature Type (default: `SIFT`, must be `SIFT`, `SURF`, `BRISK`, `ORB`, `KAZE`) (optional) </td></tr>
 
+<tr class="odd"><td> </td><td><code>frameRate</code>(double)</td>
+<td> frame rate of extrinsics</td></tr>
+
 <tr class="odd"><td> </td><td><code>t</code>(datetime array)</td>
 <td> [1 x m] datetime of images at various extraction rates in UTC </td></tr>
 
