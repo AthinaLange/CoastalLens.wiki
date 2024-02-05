@@ -106,7 +106,7 @@ Within the main script, 4 scripts will be run. These can be run independently fr
 <td> X,Y,Z coordinates of data product in local reference frame (m) </td></tr>
 
 <tr class="even"><td> </td><td><code>Irgb_2d</code> (uint8 image)</td>
-<td> [m x *x_length* x y_length x 3] timeseries of pixels extracted according to dimensions of xlim and ylim</td></tr>
+<td> [m x x_length x y_length x 3] timeseries of pixels extracted according to dimensions of xlim and ylim</td></tr>
 
 </tbody>
 </table>
