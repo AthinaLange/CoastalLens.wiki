@@ -32,11 +32,11 @@
 <tr class="even"><td> </td><td><code>intrinsics</code>(cameraIntrinsics)</td>
 <td> camera intrinsic as calibrated in the cameraCalibrator tool</td></tr>
 
-<tr class="odd"><td> </td><td><code>mask</code>(logical)</td>
-<td> mask over ocean region (same dimension as I) - used to speed up computational time (optional) </td></tr>
+<tr class="odd"><td> </td><td><code>mask</code>(logical) (optional) </td>
+<td> mask over ocean region (same dimension as I) - used to speed up computational time</td></tr>
 
-<tr class="odd"><td> </td><td><code>Feature_Method</code>(string)</td>
-<td> Feature Type (default: `SIFT`, must be `SIFT`, `SURF`, `BRISK`, `ORB`, `KAZE`) (optional) </td></tr>
+<tr class="odd"><td> </td><td><code>Feature_Method</code>(string) (optional) </td>
+<td> Feature Type (default: `SIFT`, must be `SIFT`, `SURF`, `BRISK`, `ORB`, `KAZE`)</td></tr>
 
 
 </tbody>
