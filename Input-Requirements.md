@@ -1,5 +1,5 @@
 
-## Known information
+## Required input information
 * timezone of videos (can also select UTC)
 * camera intrinsics from [cameraCalibrator tool](https://www.mathworks.com/help/vision/ref/cameracalibrator-app.html) or in [CIRN format](https://github.com/Coastal-Imaging-Research-Network/CIRN-Quantitative-Coastal-Imaging-Toolbox/wiki/5.-Equation-and-Coordinate-System-Definitions:-Intrinsics) <br/>
 If you have both a distorted and undistorted version, know which to use for which flight.
