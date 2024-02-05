@@ -30,28 +30,32 @@ Within the main script, 4 scripts will be run. These can be run independently fr
 <td>Structure: extrinsics & intrinsics information (stored in *_IOEO_*Hz.mat) </td>
 </tr>
 <tr class="even"><td> </td>
-<td><code>intrinsics</code></td>
-<td> cameraIntrinsics - from cameraCalibrator </td>
+<td><code>intrinsics</code>(cameraIntrinsics)</td>
+<td> camera intrinsic as calibrated in the cameraCalibrator tool</td>
+</tr>
+<tr class="even"><td> </td>
+<td><code>I</code> (uint8 image)</td>
+<td> undistorted initial frame </td>
 </tr>
 <tr class="odd"><td> </td>
-<td><code>image_gcp</code></td>
+<td><code>image_gcp</code> (double)</td>
 <td>[n x 2] ground control location in inital frame </td>
 </tr>
 <tr class="even"><td> </td>
-<td><code>world_gcp</code></td>
+<td><code>world_gcp</code> (double)</td>
 <td>[n x 3] ground control location in world coordinate frame (x,y,z) </td>
 </tr>
 <tr class="even"><td> </td>
-<td><code>worldPose</code></td>
-<td>rigidtform3d object - world Pose of camera, based off ground control location</td>
+<td><code>worldPose</code>(rigidtform3d)</td>
+<td>world Pose of camera, based off ground control location</td>
 </tr>
 <tr class="odd"><td> </td>
-<td><code>mask</code></td>
-<td> mask over ocean region - used to speed up computational time </td>
+<td><code>mask</code>(logical)</td>
+<td> mask over ocean region (same dimension as I) - used to speed up computational time </td>
 </tr>
 <tr class="odd"><td> </td>
-<td><code>extrinsics_2d</code></td>
-<td> projtform2d - 2d projective transformation of image. </td>
+<td><code>extrinsics_2d</code>(projtform2d)</td>
+<td> 2d projective transformation of image. </td>
 </tr>
 
   
