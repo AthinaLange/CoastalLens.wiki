@@ -1,5 +1,6 @@
 # UAV automated rectification toolbox
 - [Overview]
+- [Input Requirements]
 - [Script Descriptions]
    - [input_day_flight_data]
    - [extract_images_from_UAV]
@@ -38,6 +39,7 @@
 
 
 [Overview]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/
+[Input Requirements] : https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements
 [Script Descriptions]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/Script-Descriptions
 [input_day_flight_data]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/input_day_flight_data
 [extract_images_from_UAV]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/extract_images_from_UAV
