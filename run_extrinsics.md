@@ -73,12 +73,13 @@
 </table>
 
 
-Requires [ffmpeg](https://ffmpeg.org) </br>
 
 For each extraction frame rate:
-* make Hz directory for images
-* for every movie to be extracted: extract images from video at extraction frame rate using ffmpeg (into separate folders initially)
-* move images from movie folders into group folder and rename sequentially
+* extract features in first frame
+* for all subsequent images:
+    * detect SIFT (or other) features
+    * find matching features between current frame and previous frame
+    * find projective 2D transformation of current frame
 
 ### Function Dependencies
 `get_extrinsics_fd` <br/>
@@ -86,5 +87,5 @@ For each extraction frame rate:
 
 ## Citation Info 
 github.com/AthinaLange/UAV_automated_rectification <br/>
-Sept 2023; 
+Jan 2024; 
 
