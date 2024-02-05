@@ -47,7 +47,7 @@ Within the main script, 4 scripts will be run. These can be run independently fr
 </tr>
 <tr class="even"><td> </td>
 <td><code>worldPose</code>(rigidtform3d)</td>
-<td>world Pose of camera, based off ground control location</td>
+<td>world pose of camera, based off ground control location</td>
 </tr>
 <tr class="odd"><td> </td>
 <td><code>mask</code>(logical)</td>
