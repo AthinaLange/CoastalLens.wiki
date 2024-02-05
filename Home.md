@@ -25,9 +25,9 @@ Within the main script, 4 scripts will be run. These can be run independently fr
 </thead>
 <tbody>
 <tr class="odd">
-<td><code>R</code></td>
+<td><code>R</code> (structure)</td>
 <td> </td>
-<td>Structure: extrinsics & intrinsics information (stored in *_IOEO_*Hz.mat) </td>
+<td>extrinsics & intrinsics information (stored in *_IOEO_*Hz.mat) </td>
 </tr>
 <tr class="even"><td> </td>
 <td><code>intrinsics</code>(cameraIntrinsics)</td>
@@ -60,8 +60,8 @@ Within the main script, 4 scripts will be run. These can be run independently fr
 
   
 <tr class="odd">
-<td><code>Products</code></td><td> </td>
-<td>Structure: Data Products (stored in *_Products_*Hz.mat)</td>
+<td><code>Products</code>(structure)</td> <td> </td>
+<td>Data Products (stored in *_Products_*Hz.mat)</td>
 </tr>
 <tr class="even"><td> </td><td><code>productType</code>(string)</td>
 <td> 'cBathy' , 'Timestack', 'yTransect'</td></tr>
