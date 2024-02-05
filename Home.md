@@ -67,7 +67,7 @@ Within the main script, 4 scripts will be run. These can be run independently fr
   
 <tr class="odd">
 <td><code>Products</code>(structure)</td> <td> </td>
-<td>Data Products (stored in *_Products_*Hz.mat)</td>
+<td>Data Products (stored in *_Products.mat)</td>
 </tr>
 <tr class="even"><td> </td><td><code>productType</code>(string)</td>
 <td> 'cBathy' , 'Timestack', 'yTransect'</td></tr>
