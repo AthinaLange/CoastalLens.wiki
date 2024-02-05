@@ -4,11 +4,14 @@
 * camera intrinsics from [cameraCalibrator tool](https://www.mathworks.com/help/vision/ref/cameracalibrator-app.html) or in [CIRN format](https://github.com/Coastal-Imaging-Research-Network/CIRN-Quantitative-Coastal-Imaging-Toolbox/wiki/5.-Equation-and-Coordinate-System-Definitions:-Intrinsics) <br/>
 If you have both a distorted and undistorted version, know which to use for which flight.
 * Products you want to generate ([See below](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#Products))
+    * origin latitude, longitude and shorenormal angle (deg CW from North)
 * video file prefix (e.g. all DJI images/videos begin with 'DJI_') - limits files that you pull metadata from to only relevant images/videos (OPTIONAL)
 * image/video file extension (set up for image: JPG, PNG and video: MOV, MP4, TS). 
 * [exiftool](https://exiftool.org) installed or metadata .csv file ([See below](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#metadata))
 * Ground control point (GCP) coordinates you want to use  ([See below](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#GCP))
 
+
+***
 
 
 ## Camera Intrinsics
@@ -17,7 +20,41 @@ If you have both a distorted and undistorted version, know which to use for whic
 * If coming from the [CIRN intrinsics](https://github.com/Coastal-Imaging-Research-Network/CIRN-Quantitative-Coastal-Imaging-Toolbox/wiki/5.-Equation-and-Coordinate-System-Definitions:-Intrinsics): please save the [1 x 11] array as `intrinsics`.
 
 ## Products
+Constructing the domain for cBathy-type grids, xTransects and yTransects. <br/>
 
+**Requires**: 
+* origin latitude (decimal degrees < 90), 
+* origin longitude (decimal degrees < 180) and 
+* origin shorenormal angle (degrees CW from North, between 0 and 360) 
+* frame rate for each product. Can extract multiple of the same products at different frame rates. 
+
+[Grid](https://github.com/AthinaLange/UAV_automated_rectification/wiki/define_grid):
+* Cross-/Along-shore Extent (m)
+* Cross-/Along-shore Resolution (m)
+* z elevation - can be empty, tide level, DEM (double array)
+
+[xTransect](https://github.com/AthinaLange/UAV_automated_rectification/wiki/define_xtransect):
+* Cross-shore Extent (m)
+* Along-shore Locations of transects (m from origin)
+* Cross-shore Resolution (m)
+* z elevation - can be empty, tide level, DEM (double array)
+
+[yTransect](https://github.com/AthinaLange/UAV_automated_rectification/wiki/define_ytransect):
+* Along-shore Extent (m)
+* Cross-shore Locations of transects (m from origin)
+* Along-shore Resolution (m)
+* z elevation - can be empty, tide level, DEM (double array)
+
+
+<br/>
+
+Product coordinates are projected into image in `input_day_flight_data` and user is allowed to correct if inaccurate. <br/>
+
+If no points projected onto image, 
+* R.worldPose might not have found a solution because the image was not undistorted -> go back and assess the camera intrinsics. 
+* R.worldPose might not have found a solution because not enough correspondence points were found ->go back and select more/different GCP's. 
+* Origin grid definition and GCP coordinate system might not match. 
+* Origin shorenormal angle might be incorrect
 
 ## Metadata
 Either 
