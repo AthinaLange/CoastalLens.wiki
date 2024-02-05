@@ -27,7 +27,7 @@ Within the main script, 4 scripts will be run. These can be run independently fr
 <tr class="odd">
 <td><code>R</code></td>
 <td> </td>
-<td>Structure: extrinsics information (stored in *_IOEO_*Hz.mat) </td>
+<td>Structure: extrinsics & intrinsics information (stored in *_IOEO_*Hz.mat) </td>
 </tr>
 <tr class="even"><td> </td>
 <td><code>intrinsics</code></td>
