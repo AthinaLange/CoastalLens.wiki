@@ -35,8 +35,8 @@
 <tr class="odd"><td> </td><td><code>mask</code>(logical) (optional) </td>
 <td> mask over ocean region (same dimension as I) - used to speed up computational time</td></tr>
 
-<tr class="odd"><td> </td><td><code>Feature_Method</code>(string) (optional) </td>
-<td> Feature Type (default: `SIFT`, must be `SIFT`, `SURF`, `BRISK`, `ORB`, `KAZE`)</td></tr>
+<tr class="odd"><td> </td><td><code>feature_method</code>(string) (optional) </td>
+<td> feature type to use in feature detection algorithm (default: `SIFT`, must be `SIFT`, `SURF`, `BRISK`, `ORB`, `KAZE`)</td></tr>
 
 
 </tbody>
@@ -57,8 +57,8 @@
 <tr class="odd"><td> </td><td><code>mask</code>(logical)</td>
 <td> mask over ocean region (same dimension as I) - used to speed up computational time (optional) </td></tr>
 
-<tr class="odd"><td> </td><td><code>Feature_Method</code>(string)</td>
-<td> Feature Type (default: `SIFT`, must be `SIFT`, `SURF`, `BRISK`, `ORB`, `KAZE`) (optional) </td></tr>
+<tr class="odd"><td> </td><td><code>feature_method</code>(string)</td>
+<td> feature type to use in feature detection algorithm (default: `SIFT`, must be `SIFT`, `SURF`, `BRISK`, `ORB`, `KAZE`) (optional) </td></tr>
 
 <tr class="odd"><td> </td><td><code>frameRate</code>(double)</td>
 <td> frame rate of extrinsics</td></tr>
