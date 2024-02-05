@@ -22,7 +22,7 @@
 </tr>
 <tr class="even">
 <td><code>extract_images_from_UAV</code></td>
-<td>Extracts images from videos. Requires ffmpeg.</td>
+<td>% `extract_images_from_UAV` extracts images from video files at specified frame rates for all flights on specified processing days. Requires ffmpeg.</td>
 </tr>
 <tr class="odd">
 <td><code>run_extrinsics</code></td>
