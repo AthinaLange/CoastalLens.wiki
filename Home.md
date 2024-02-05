@@ -54,6 +54,10 @@ Within the main script, 4 scripts will be run. These can be run independently fr
 <td> mask over ocean region (same dimension as I) - used to speed up computational time (optional) </td>
 </tr>
 <tr class="odd"><td> </td>
+<td><code>Feature_Method</code>(string)</td>
+<td> Feature Type (default: `SIFT`, must be `SIFT`, `SURF`, `BRISK`, `ORB`, `KAZE`)</td>
+</tr>
+<tr class="odd"><td> </td>
 <td><code>extrinsics_2d</code>(projtform2d)</td>
 <td> [1 x m] 2d projective transformation of m images. </td>
 </tr>
