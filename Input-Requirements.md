@@ -65,8 +65,8 @@ If using the NOAA: Data Access Viewer, use the draw tool (top left) to select th
 Your data can have multiple output formats: 
 * Change projection to UTM (or State Plane).
 * Change to relevant datum (recommend: NAVD83 for horizontal and NAVD88 for vertical) and in units of meters.
-*** Output Product: `Point`**
-*** Output Format: `Points - LAS`**
+* **Output Product: `Point`**
+* **Output Format: `Points - LAS`**
 * Data Class: (recommend: `All` - this will include pier, cliffs, vegetation, etc.)
 
 See example below:
