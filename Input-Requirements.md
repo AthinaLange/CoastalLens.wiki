@@ -3,9 +3,11 @@
 * timezone of videos (can also select UTC)
 * camera intrinsics from [cameraCalibrator tool](https://www.mathworks.com/help/vision/ref/cameracalibrator-app.html) or in [CIRN format](https://github.com/Coastal-Imaging-Research-Network/CIRN-Quantitative-Coastal-Imaging-Toolbox/wiki/5.-Equation-and-Coordinate-System-Definitions:-Intrinsics) <br/>
 If you have both a distorted and undistorted version, know which to use for which flight.
+* Products you want to generate ([See below](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#Products))
 * video file prefix (e.g. all DJI images/videos begin with 'DJI_') - limits files that you pull metadata from to only relevant images/videos (OPTIONAL)
 * image/video file extension (set up for image: JPG, PNG and video: MOV, MP4, TS). 
 * [exiftool](https://exiftool.org) installed or metadata .csv file ([See below](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#metadata))
+* Ground control points (GCP) you want to use ([See below](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#GCP))
 
 
 
@@ -14,16 +16,7 @@ If you have both a distorted and undistorted version, know which to use for whic
 * If camera intrinsics coming straight from cameraCalibrator tool and you have a distortion-corrected and a non-distortion-corrected version: please save the camera intrinsics or parameter object as `cameraParams_undistorted` (distortion-corrected) and `cameraParams_distorted` (non-distortion-corrected). This is an option on DJI drones, but might not be relevant to all UAV systems. 
 * If coming from the [CIRN intrinsics](https://github.com/Coastal-Imaging-Research-Network/CIRN-Quantitative-Coastal-Imaging-Toolbox/wiki/5.-Equation-and-Coordinate-System-Definitions:-Intrinsics): please save the [1 x 11] array as `intrinsics`.
 
-
-
-
-## File Extension
-If image/video file extension something other than JPG, PNG, MOV, MP4 or TS, please add it to the lists in `input_day_flight_data.m`
-```
-[jpg_id] = find_file_format_id(C, file_format = {'JPG', 'PNG'});
-[mov_id] = find_file_format_id(C, file_format = {'MOV', 'MP4', 'TS'});
-```
-Please submit a pull request or open an issue if you find an additional file extension, to include it in the toolbox. 
+## Products
 
 
 ## Metadata
@@ -41,7 +34,44 @@ Requires: FileName, CreateData and Duration headers. <br/>
 
 See below for an [example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/20201014_SIO_04.csv) of the metadata .csv file. 
 
-
 ![metadata csv file example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/20201014_SIO_04.png)
 
 
+## File Extension
+If image/video file extension something other than JPG, PNG, MOV, MP4 or TS, please add it to the lists in `input_day_flight_data.m`
+```
+[jpg_id] = find_file_format_id(C, file_format = {'JPG', 'PNG'});
+[mov_id] = find_file_format_id(C, file_format = {'MOV', 'MP4', 'TS'});
+```
+Please submit a pull request or open an issue if you find an additional file extension, to include it in the toolbox. 
+
+
+## GCP
+In order to obtain the inital position and orientation of the camera (worldPose), we use the correspondance between 3D world coordinates to their 2D image coordinate counterpart. [`estworldpose`](https://www.mathworks.com/help/vision/ref/estworldpose.html)  solves the perspective-n-point (PnP) proble using the perspective-three-point (P3P) algorithm. <br/>
+This algorithm requires at least 4 known points. 
+
+### LiDAR/SfM
+
+
+### GPS coordinates in text file
+GCP world coordinates can be obtained from a comma-separated text file and user-selection. <br/>
+1. User selects the .txt file where coordinates are stored. 
+2. User selects the GCP coordinates that were chosen. 
+
+GCP coordinates must be given as #, Eastings, Northings, Elevation.
+When selecting GCP in image, please do it in 
+
+![select_target_gcp example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/select_target_gcp_example.png)
+
+
+### MATLAB v2022a or lower
+We use the recommended [`estworldpose`](https://www.mathworks.com/help/vision/ref/estworldpose.html) function which requires MATLAB 2022b or higher.
+If you are using an older version of MATLAB, you can use the alternative [`estimateWorldCameraPose`](https://www.mathworks.com/help/vision/ref/estimateworldcamerapose.html). All lines (3 places) that reference `estworldpose` in `input_day_flight_data.m` should go from
+```
+worldPose = estworldpose(image_gcp,world_gcp, R.intrinsics);
+```
+to 
+```
+[worldOrientation,worldLocation] = estimateWorldCameraPose(image_gcp, world_gcp, R.intrinsics);
+worldPose = rigid3d(worldOrientation, worldLocation);
+```
