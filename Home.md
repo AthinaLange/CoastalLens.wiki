@@ -99,13 +99,13 @@ Within the main script, 4 scripts will be run. These can be run independently fr
 <tr class="even"><td> </td><td><code>z</code> (double)</td>
 <td> Elevation (m in standard reference f rame). Can be NaN (will be projected to 0), tide level or DEM. </td></tr>
 
-<tr class="even"><td> </td><td><code>t</code></td>
-<td> datetime of images at given extraction rate in UTC. </td></tr>
+<tr class="even"><td> </td><td><code>t</code> (datetime array)</td>
+<td> [1 x m] datetime of images at given extraction rate in UTC. </td></tr>
 
-<tr class="odd"><td> </td><td><code>localX / localY / localZ</code></td>
+<tr class="odd"><td> </td><td><code>localX / localY / localZ</code> (double)</td>
 <td> X,Y,Z coordinates of data product in local reference frame (m) </td></tr>
 
-<tr class="even"><td> </td><td><code>Irgb_2d</code></td>
+<tr class="even"><td> </td><td><code>Irgb_2d</code> (uint8 image)</td>
 <td> Data product</td></tr>
 
 </tbody>
