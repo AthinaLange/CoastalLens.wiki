@@ -55,7 +55,7 @@ Within the main script, 4 scripts will be run. These can be run independently fr
 </tr>
 <tr class="odd"><td> </td>
 <td><code>extrinsics_2d</code>(projtform2d)</td>
-<td> 2d projective transformation of image. </td>
+<td> [1 x m] 2d projective transformation of m images. </td>
 </tr>
 
   
