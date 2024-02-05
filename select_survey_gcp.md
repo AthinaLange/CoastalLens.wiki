@@ -14,7 +14,7 @@
 <tr class="even"><td><code>image_fig</code> (figure handle)</td>
 <td> figure handle for image to load in </td></tr>
 <tr class="odd"><td><code>main_fig</code> (figure handle)</td>
-<td> figure handle where pointcloud willbe displayed and zoom area chosen </td></tr>
+<td> figure handle where pointcloud will be displayed and zoom area chosen </td></tr>
 <tr class="even"><td><code>zoom_fig</code> (figure handle)</td>
 <td> figure handle where zoomed in pointcloud will be displayed and point clicked </td></tr>
 
