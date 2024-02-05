@@ -10,11 +10,11 @@
 <tbody>
 
 <tr class="odd"><td><code>images</code> (imageDatastore)</td>
-<td> image dataset (n images) to use to construct panorama </td></tr>
+<td> image dataset (m images) to use to construct panorama </td></tr>
 <tr class="even"><td><code>intrinsics</code> (cameraIntrinsics)</td>
 <td> camera intrinsics as calibrated in the cameraCalibrator tool</td></tr>
 <tr class="odd"><td><code>extrinsics</code> (projtform2d)</td>
-<td> [1 x n] projection for n images</td></tr>
+<td> [1 x m] projection for m images</td></tr>
 
 </tbody>
 </table>
