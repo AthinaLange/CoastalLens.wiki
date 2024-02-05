@@ -7,7 +7,7 @@ If you have both a distorted and undistorted version, know which to use for whic
 * video file prefix (e.g. all DJI images/videos begin with 'DJI_') - limits files that you pull metadata from to only relevant images/videos (OPTIONAL)
 * image/video file extension (set up for image: JPG, PNG and video: MOV, MP4, TS). 
 * [exiftool](https://exiftool.org) installed or metadata .csv file ([See below](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#metadata))
-* Ground control points (GCP) you want to use ([See below](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#GCP))
+* Ground control point (GCP) coordinates you want to use  ([See below](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#GCP))
 
 
 
@@ -58,18 +58,22 @@ All coordinates must be in the same coordinate reference frame as the defined or
 
 ### LiDAR/SfM
 Pointclouds can be used to obtain the world coordinates of specific points in the field of view. <br/>
-These pointclouds must be a .las file format and can either be a locally-done survey or can be obtained from the [NOAA: Data Access Viewer](https://coast.noaa.gov/dataviewer/#/lidar/search/). <br/>
+These pointclouds must be a `.las` file format and can either be a locally-done survey or can be obtained from the [NOAA: Data Access Viewer](https://coast.noaa.gov/dataviewer/#/lidar/search/). <br/>
 
 If using the NOAA: Data Access Viewer, use the draw tool (top left) to select the extent of the LiDAR survey you want to use. Please select the latest Lidar survey and click 'Add to Cart'. <br/>
 
 Your data can have multiple output formats: 
 * Change projection to UTM (or State Plane).
 * Change to relevant datum (recommend: NAVD83 for horizontal and NAVD88 for vertical) and in units of meters.
-* Output Product: `Point`
-* Output Format: `Points - LAS`
+*** Output Product: `Point`**
+*** Output Format: `Points - LAS`**
 * Data Class: (recommend: `All` - this will include pier, cliffs, vegetation, etc.)
+
 See example below:
-!<img src="https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/NOAA_LIDAR_outputs.png" width="500">
+
+<img src="https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/NOAA_LIDAR_outputs.png" width="500">
+
+You will receive an email where you can download the `.las` file and save it to your `DATA` folder. 
 
 ### GPS coordinates in text file
 These points can be targets that have been GPS'd in the field (same as the GCP points in the [CIRN QCIT](https://github.com/Coastal-Imaging-Research-Network/CIRN-Quantitative-Coastal-Imaging-Toolbox/wiki/3.-Script-Descriptions:-B_gcpSelection)) OR known buildings/objects that are fixed and have GPS'd before. <br/>
@@ -80,7 +84,7 @@ GCP world coordinates can be obtained from a comma-separated text file (saved as
 GCP coordinates must be given as #, Eastings, Northings, Elevation. <br/>
 When selecting GCP in the image, please do it in sequential order of the text file (e.g click GCP in order # 1,4,6,7, not in order # 1,7,6,4)
 
-!<img src="https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/select_target_gcp_example.png" width="1000">
+<img src="https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/select_target_gcp_example.png" width="1000">
 
 
 ### MATLAB v2022a or lower
