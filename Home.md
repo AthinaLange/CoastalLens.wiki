@@ -57,6 +57,8 @@ Within the main script, 4 scripts will be run. These can be run independently fr
 <td><code>Feature_Method</code>(string)</td>
 <td> Feature Type (default: `SIFT`, must be `SIFT`, `SURF`, `BRISK`, `ORB`, `KAZE`)</td>
 </tr>
+<tr class="odd"><td> </td><td><code>frameRate</code>(double)</td>
+<td> frame rate of extrinsics</td></tr>
 <tr class="odd"><td> </td>
 <td><code>extrinsics_2d</code>(projtform2d)</td>
 <td> [1 x m] 2d projective transformation of m images. </td>
