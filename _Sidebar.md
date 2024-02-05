@@ -70,5 +70,5 @@
 [select_pointcloud_gcp]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/select_pointcloud_gcp
 [select_pcshow_point]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/select_pcshow_point
 [Equations & Coordinate System Definitions]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/Equations-&-Coordinate-System-Definitions
-[Installation Help]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/installation_help
+[Installation Help]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/Installation-Help
 [References]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/references
