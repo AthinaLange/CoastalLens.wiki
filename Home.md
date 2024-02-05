@@ -7,6 +7,15 @@ Current workflow code: [UAV_rectification_v01_2024.m](https://github.com/AthinaL
 
 Within the main script, 4 scripts will be run. These can be run independently from each other, but requires the directories and days to process that are user-specified at the beginning of the main script. Other scripts (_run_extrinsics.m_, _get_products.m_) require data that is generated and saved in _input_day_flight_data.m_, and won't execute without the data having been previously saved. 
 
+### Data Input
+* timezone of videos (can also select UTC)
+* camera intrinsics from [cameraCalibrator tool](https://www.mathworks.com/help/vision/ref/cameracalibrator-app.html) or in [CIRN format](https://github.com/Coastal-Imaging-Research-Network/CIRN-Quantitative-Coastal-Imaging-Toolbox/wiki/5.-Equation-and-Coordinate-System-Definitions:-Intrinsics) <br/>
+If you have both a distorted and undistorted version, know which to use for which flight.
+* Products you want to generate ([See](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#Products))
+* video file prefix (e.g. all DJI images/videos begin with 'DJI_') - limits files that you pull metadata from to only relevant images/videos (OPTIONAL)
+* image/video file extension (set up for image: JPG, PNG and video: MOV, MP4, TS). 
+* [exiftool](https://exiftool.org) installed or metadata .csv file ([See](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#metadata))
+* Ground control point (GCP) coordinates you want to use  ([See](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#GCP))
 
 ### Data Output
 <table>
