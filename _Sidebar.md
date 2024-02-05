@@ -32,6 +32,7 @@
    - [select_timezone]
    - [user_input_products]
 - [Equations & Coordinate System Definitions]
+- [Installation Help]
 - [References]
 
 
@@ -69,4 +70,5 @@
 [select_pointcloud_gcp]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/select_pointcloud_gcp
 [select_pcshow_point]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/select_pcshow_point
 [Equations & Coordinate System Definitions]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/Equations-&-Coordinate-System-Definitions
-[References]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/References
+[Installation Help]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/installation_help
+[References]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/references
