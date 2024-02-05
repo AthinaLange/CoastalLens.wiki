@@ -1,11 +1,115 @@
+`input_day_flight_data` returns all user-specified required input data for the UAV_automated_rectification toolbox. 
 
 
+## Description
+### Inputs
+<table>
+<colgroup><col width="20%" /><col width="80%" /></colgroup>
+<thead><tr class="header"><th>Variable</th><th>Description</th></tr></thead>
+<tbody>
 
+<tr class="odd"><td><code>global_dir</code> (string)</td>
+<td> global directory - where CODES and (typically) DATA  are located. </td></tr>
 
+<tr class="odd"><td><code>day_files</code> (structure)</td>
+<td> folders of the days to process - requires day_files.folder and day_files.name </td></tr>
 
+</tbody>
+</table>
 
+### Returns
+Returned for every day (stored in `day_input_data.mat`):
+<table>
+<colgroup><col width="20%" /><col width="20%" /><col width="60%" /></colgroup>
+  
+<thead><tr class="header"><th>Variable</th><th> Fields </th><th>Description</th></tr></thead>
+<body>
 
+<tr class="odd"><td><code>cameraParams*</code> (cameraIntrinsics)</td><td> </td>
+<td>camera intrinsics as calibrated in the cameraCalibrator tool</td></tr>
 
+<tr class="odd"><td><code>extract_Hz</code> (double)</td><td> </td>
+<td>extraction frame rate (Hz) - obtained from Products</td></tr>
+
+<tr class="odd"><td><code>flights</code> (structure)</td>
+<td> </td><td>folders of the flights to process - requires flights.folder and flights.name</td></tr>
+
+<tr class="odd"><td><code>drone_type</code> (string)</td>
+<td> </td><td>drone type (e.g. DJI) - used for file prefix </td></tr>
+
+<tr class="odd"><td><code>tz</code> (string)</td>
+<td> </td><td>user-selected Internet Assigned Numbers Authority (IANA) time zone accepted by the datetime function</td></tr>
+
+<tr class="odd">
+<td><code>Products</code>(structure)</td> <td> </td>
+<td>Data Products</td>
+
+<tr class="odd"><td> </td><td><code>productType</code> (string)</td>
+<td> 'cBathy', 'Timestack', 'yTransect' </td></tr>
+
+<tr class="odd"><td> </td><td><code>type</code> (string)</td>
+<td> 'Grid', 'xTransect', 'yTransect' </td></tr>
+
+<tr class="even"><td> </td><td><code>frameRate</code> (double) </td>
+<td> frame rate of product (Hz) </td></tr>
+
+<tr class="odd"><td> </td><td><code>lat</code> (double)</td>
+<td> latitude of origin grid </td></tr>
+
+<tr class="even"><td> </td><td><code>lon</code> (double)</td>
+<td> longitude of origin grid </td></tr>
+
+<tr class="odd"><td> </td><td><code>angle</code> (double)</td>
+<td> shorenormal angle of origin grid (deg CW from North) </td></tr>
+
+<tr class="odd"><td> </td><td><code>xlim / ylim</code> (double)</td>
+<td>cross-/along-shore limits (+ is offshore of origin / right of origin looking offshore) (m)</td></tr>
+
+<tr class="even"><td> </td><td><code>dx/dy</code> (double)</td>
+<td> Cross-/along-shore resolution (m) </td></tr>
+
+<tr class="odd"><td> </td><td><code>x / y</code> (double) </td>
+<td> Cross-/along-shore distance from origin (m). Used for transects. </td></tr>
+
+<tr class="even"><td> </td><td><code>z</code> (double)</td>
+<td> Elevation (m in standard reference f rame). Can be NaN (will be projected to 0), tide level or DEM. </td></tr>
+
+</tbody>
+</table>
+
+Returned for every flight (stored in `*_IOEO.mat`):
+<table>
+<colgroup><col width="20%" /><col width="20%" /><col width="60%" /></colgroup>
+  
+<thead><tr class="header"><th>Variable</th><th> Fields </th><th>Description</th></tr></thead>
+<body>
+
+<tr class="odd"><td><code>R</code> (structure)</td>
+<td> </td><td>extrinsics & intrinsics information </td></tr>
+
+<tr class="even"><td> </td><td><code>intrinsics</code>(cameraIntrinsics)</td>
+<td> camera intrinsic as calibrated in the cameraCalibrator tool</td></tr>
+
+<tr class="even"><td> </td><td><code>I</code> (uint8 image)</td>
+<td> undistorted initial frame </td></tr>
+
+<tr class="odd"><td> </td><td><code>image_gcp</code> (double)</td>
+<td>[n x 2] ground control location in inital frame </td></tr>
+
+<tr class="even"><td> </td><td><code>world_gcp</code> (double)</td>
+<td>[n x 3] ground control location in world coordinate frame (x,y,z) </td></tr>
+
+<tr class="even"><td> </td><td><code>worldPose</code>(rigidtform3d)</td>
+<td>orientation and location of camera in world coordinates, based off ground control location (pose, not extrinsic)</td></tr>
+
+<tr class="odd"><td> </td><td><code>mask</code>(logical)</td>
+<td> mask over ocean region (same dimension as I) - used to speed up computational time (optional) </td></tr>
+
+<tr class="odd"><td> </td><td><code>feature_method</code>(string)</td>
+<td> feature type to use in feature detection algorithm (default: `SIFT`, must be `SIFT`, `SURF`, `BRISK`, `ORB`, `KAZE`)</td></tr>
+
+</tbody>
+</table>
 
 
 ### Function Dependencies
@@ -25,5 +129,6 @@
 `plot_transect` <br/>
 `define_ytransect` <br/>
 
-
-
+## Citation Info 
+github.com/AthinaLange/UAV_automated_rectification <br/>
+Jan 2024; 
