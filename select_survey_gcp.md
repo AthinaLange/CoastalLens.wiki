@@ -1,4 +1,4 @@
-`select_survey_gcp` returns world coordinates (from pointcloud) and pixel coordinates of selected points in image.
+`select_survey_gcp` returns world coordinates (from pointcloud) and pixel coordinates of selected points in image. Minimum required 4. 
 ## Syntax
      [survey_gcp, image_gcp] = select_survey_gcp(I, image_fig,main_fig, zoom_fig)
 
