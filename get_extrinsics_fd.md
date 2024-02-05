@@ -27,7 +27,7 @@
 <td>Feature type (default : 'SIFT')</td></tr>
 
 <tr class="odd"><td><code>mask</code> (logical)</td>
-<td>binary mask. helps cut down on processing time.</td></tr>
+<td>binary mask (same dimensions as images). helps cut down on processing time.</td></tr>
 
 
 </tbody>
