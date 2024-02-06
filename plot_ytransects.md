@@ -29,8 +29,12 @@
 `ll_to_utm`
 
 ## Example 1
-    plot_ytransects(Products(1), R.I, R.intrinsics, R.worldPose)
- 
+    plot_ytransects(Products, R.I, R.intrinsics, R.worldPose)
+
+ ### Example of `plot_ytransects`
+
+![plot_ytransects_example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/plot_ytransects_example.png)
+
 
 ## Citation Info 
 github.com/AthinaLange/UAV_automated_rectification <br/>
