@@ -25,6 +25,12 @@ timezones.
 ## Example 1
     [timezone] = select_timezone;
     datetime('now', 'TimeZone', timezone)
+
+
+### Example of `select_timezone'
+![select_timezone_example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/select_timezone_example.png)
+
+
  
 
 ## Citation Info 
