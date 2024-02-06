@@ -71,6 +71,13 @@
 </tbody>
 </table>
 
+### Example of `define_ytransect`
+Frame Rate : 1Hz <br/>
+Along-shore Distance: 200m on either side of origin <br/>
+Cross-shore Locations: at 50, 100 and 200m offshore of origin <br/>
+Along-shore Resolution: 1m <br/>
+Tide level: 1.04 NAVD88m <br/>
+<img src ='https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/define_ytransects_example.png' width="150">
 
 ## Citation Info 
 github.com/AthinaLange/UAV_automated_rectification <br/>
