@@ -9,6 +9,9 @@ Within the main script, 4 scripts will be run. These can be run independently fr
 
 ### Data Input
 More information is given [here](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/).
+
+Rectified images can be generated with a 'Grid' product.
+
 * timezone of videos (can also select UTC)
 * camera intrinsics from [cameraCalibrator tool](https://www.mathworks.com/help/vision/ref/cameracalibrator-app.html) or in [CIRN format](https://github.com/Coastal-Imaging-Research-Network/CIRN-Quantitative-Coastal-Imaging-Toolbox/wiki/5.-Equation-and-Coordinate-System-Definitions:-Intrinsics) <br/>
 If you have both a distorted and undistorted version, know which to use for which flight.
