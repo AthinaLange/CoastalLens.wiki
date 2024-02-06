@@ -30,7 +30,11 @@
 </tr>
 <tr class="even">
 <td><code>get_products</code></td>
-<td><code>get_products</code> returns extracted image pixel for coordinates of Products. </td>
+<td><code>get_products</code> returns extracted image pixel for coordinates of Products and saves Timex, Brightest and Darkest image products. </td>
+</tr>
+<tr class="odd">
+<td><code>save_products</code></td>
+<td><code>save_products</code> saves rectified image products from Products in Rectified_images folder. </td>
 </tr>
 </tbody>
 </table>
