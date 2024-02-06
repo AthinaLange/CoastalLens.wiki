@@ -36,6 +36,9 @@
     figure
     imshow(I_mask)
 
+## Example of select_ocean_mask.m
+![select_ocean_mask_example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/select_ocean_mask.png)
+
 ## Citation Info 
 github.com/AthinaLange/UAV_automated_rectification <br/>
 Nov 2023; 
