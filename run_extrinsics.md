@@ -81,6 +81,8 @@ For each extraction frame rate:
     * find matching features between current frame and previous frame
     * find projective 2D transformation of current frame
 
+Allowed feature types: [[`SIFT`](https://www.mathworks.com/help/vision/ref/siftpoints.html)], [[`SURF`](https://www.mathworks.com/help/vision/ref/surfpoints.html)], [[`BRISK`](https://www.mathworks.com/help/vision/ref/briskpoints.html)], [[`ORB`](https://www.mathworks.com/help/vision/ref/orbpoints.html)], [[`KAZE`](https://www.mathworks.com/help/vision/ref/kazepoints.html)]
+
 ### Function Dependencies
 `get_extrinsics_fd` <br/>
 `plot_panorama`
