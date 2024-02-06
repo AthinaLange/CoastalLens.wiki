@@ -18,6 +18,10 @@ Data must be comma-separated list in .txt file
 </tbody>
 </table>
 
+### Example of `select_data_from_text_file`
+
+![select_target_gcp_example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/select_target_gcp_example.png)
+
 
 ## Citation Info 
 github.com/AthinaLange/UAV_automated_rectification <br/>
