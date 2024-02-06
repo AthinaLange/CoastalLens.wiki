@@ -38,10 +38,11 @@
 Passing the figure handles is necessary. <br/>
 Option to save selected pointcloud points for future use. 
 
-## Example 1
-Place rectangle box over the relevant region for a given GCP to downsample points. <br/>
-In zoomed in pointCloud, click on GCP, and hit Enter. Confirm if you like the point, or reclick. <br/>
-Repeat for all GCPs to be found
+### Example of `select_pointcloud_gcp`
+Load in subsampled full pointcloud (a). Choose subsampled box where GCP point is located and click 'Continue'. Zoomed in region at full resolution plotted (b) and user goes to GCP point. Click in pointcloud and press 'Enter'. Closest pointcloud point shown (red dot c). Drag around to check that it is the correct point (check elevation). Click 'See GCP? and user will be prompted if they are happy with the point, or if they want to reselect (goes back to b). This can be repeated until the correct/nearest point has been selected. 
+After user is happy with point, will return to (a) and process repeats for all gcps.
+
+![select_pointcloud_gcp_example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/pc_example.png)
 
 ## Citation Info 
 github.com/AthinaLange/UAV_automated_rectification <br/>
