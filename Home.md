@@ -2,6 +2,12 @@
 
 This is based on the [CIRN Qualitative Coastal Imaging Toolbox](https://github.com/Coastal-Imaging-Research-Network/CIRN-Quantitative-Coastal-Imaging-Toolbox). 
 
+
+WHY
+
+
+HOW ... Feature Detection and 2D Projective transformation (Panorama approach)
+
 # Workflow
 Main entry point script: [UAV_rectification_v01_2024.m](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/UAV_rectification_v01_2024.m)
 
