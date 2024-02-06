@@ -32,8 +32,12 @@
 Passing the figure handles is necessary. <br/>
 
 ## Example 1
-Click on however many GCP you would like to use <br/>
-To exit, click outside image
+Initial undistorted frame is plotted (a). Zoom into 1st GCP point (b) and click GCP (out of zoom mode). Repeat for all GCP/known coordinate points (c). Click outside of the image to exit and it will plot all chosen points (d).
+
+### Example of `select_target_gcp`
+
+![select_image_gcp_example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/select_image_gcp_example.png)
+
 
 ## Citation Info 
 github.com/AthinaLange/UAV_automated_rectification <br/>
