@@ -1,4 +1,4 @@
-`save_products` saves rectified image products from Products.
+`save_products` saves rectified image products from Products in `Rectified_images` folder.
 
 ## Description
 ### Inputs
