@@ -68,6 +68,7 @@ Showing matched features between Frame 1 and Frame 62. <br/>
 
 (b): Composite RGB image showing Frame 1 and Frame 62 overlaid in purple and green respectively. <br/>
 Grey region shows agreement between both frames - stable.
+
 ![get_extrinsics_fd_example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/get_extrinsics_fd_example.png)
 
 
