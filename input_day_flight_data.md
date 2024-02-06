@@ -18,7 +18,7 @@
 </table>
 
 ### Returns
-Returned for every day (stored in `day_input_data.mat`):
+Returned for every day (stored in `day_input_data.mat`) - this data can also be loaded in as a configuration file:
 <table>
 <colgroup><col width="20%" /><col width="20%" /><col width="60%" /></colgroup>
   
