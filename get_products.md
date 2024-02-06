@@ -1,4 +1,4 @@
-`get_products` returns extracted image pixel for coordinates of Products.
+`get_products` returns extracted image pixel for coordinates of Products and saves Timex, Brightest and Darkest image products.
 
 ## Description
 ### Inputs
