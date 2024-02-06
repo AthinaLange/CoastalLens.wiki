@@ -3,7 +3,7 @@
     save_rectified_image(oname, save_dir, Products)
 
 ## Description
-### Inputs
+### Args
 <table>
 <colgroup><col width="20%" /><col width="20%" /><col width="60%" /></colgroup>
 <thead><tr class="header"><th>Variable</th><th> Field </th><th>Description</th></tr></thead>
@@ -45,6 +45,13 @@
 </table>
 
 ### Returns
+
+## Example 1
+    oname = '20211215_Torrey_Flight_04'
+    odir = fullfile(global_dir, 'DATA', '20211215_Torrey', 'Flight_04')
+    save_dir = fullfile(odir, 'Rectified_images')
+    load(fullfile(odir, 'Processed_data', [oname '_Products.mat']), 'Products)
+    save_rectified_image(oname, save_dir, Products)
 
 ## Citation Info 
 github.com/AthinaLange/UAV_automated_rectification <br/>
