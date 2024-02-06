@@ -5,7 +5,10 @@ This is based on the [CIRN Qualitative Coastal Imaging Toolbox](https://github.c
 # Workflow
 Main entry point script: [UAV_rectification_v01_2024.m](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/UAV_rectification_v01_2024.m)
 
-Within the main script, 4 scripts will be run. These can be run independently from each other, but requires the directories and days to process that are user-specified at the beginning of the main script. Other scripts (_run_extrinsics.m_, _get_products.m_) require data that is generated and saved in _input_day_flight_data.m_, and won't execute without the data having been previously saved. 
+Within the main script, 4 scripts will be run.  <br/>
+These can be run independently from each other, but requires the directories and days to process that are user-specified at the beginning of the main script. Other scripts (`run_extrinsics.m`, `get_products.m`) require data that is generated and saved in `input_day_flight_data.m`, and won't execute without the data having been previously saved.  <br/>
+
+`save_products.m` will save all the generated data products (rectified images, timestacks, etc) as png's and is an optional code. 
 
 ### Data Input
 More information is given [here](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/).
