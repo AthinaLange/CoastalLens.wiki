@@ -115,7 +115,7 @@ You will receive an email where you can download the `.las` file and save it to 
 
 ### GPS coordinates in text file
 These points can be targets that have been GPS'd in the field (same as the GCP points in the [CIRN QCIT](https://github.com/Coastal-Imaging-Research-Network/CIRN-Quantitative-Coastal-Imaging-Toolbox/wiki/3.-Script-Descriptions:-B_gcpSelection)) OR known buildings/objects that are fixed and have GPS'd before. <br/>
-GCP world coordinates can be obtained from a comma-separated text file (example saved as `gps_northings.txt`) and user-selection. <br/>
+GCP world coordinates can be obtained from a comma-separated text file (example saved as [`gps_northings.txt`](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/DATA/20211215_Torrey/gps_northings.txt)) and user-selection. <br/>
 1. User selects the .txt file where coordinates are stored. 
 2. User selects the GCP coordinates that were chosen. 
 
