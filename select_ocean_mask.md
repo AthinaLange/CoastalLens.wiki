@@ -28,11 +28,11 @@
 </table>
 
 ## Example 1
-    I = imread('DATA/20211215_Torrey/Flight_04/DJI_0001.JPG');
+    I = imread('DATA/20211215_Torrey/Flight_04/Processed_data/undistortImage.png');
     [mask] = select_ocean_mask(I);
     [I_mask] = apply_binary_mask(I, mask);
     figure
-    image(I_mask)
+    imshow(I_mask)
 
 ## Example of select_ocean_mask.m
 ![select_ocean_mask_example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/select_ocean_mask.png)
