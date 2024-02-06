@@ -4,6 +4,16 @@
 ## Description
 
 ### Args
+<table>
+<colgroup><col width="20%" /><col width="80%" /></colgroup>
+<thead><tr class="header"><th>Variable</th><th>Description</th></tr></thead>
+<tbody>
+
+<tr class="odd"><td><code>global_dir</code> (string)</td>
+<td> global directory - where CODES and (typically) DATA  are located. </td></tr>
+
+</tbody>
+</table>
 
 ### Returns 
 <table>
