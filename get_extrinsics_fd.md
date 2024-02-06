@@ -46,7 +46,7 @@
 </table>
 
 
-Allowed feature types: [[`SIFT`](https://www.mathworks.com/help/vision/ref/siftpoints.html)], [[`SURF`](https://www.mathworks.com/help/vision/ref/surfpoints.html)], [[`BRISK`](https://www.mathworks.com/help/vision/ref/briskpoints.html)], [[`ORB`](https://www.mathworks.com/help/vision/ref/orbpoints.html)], [[`KAZE`](https://www.mathworks.com/help/vision/ref/kazepoints.html)]
+Allowed feature types: [[`SIFT`](https://www.mathworks.com/help/vision/ref/siftpoints.html)] (recommended), [[`SURF`](https://www.mathworks.com/help/vision/ref/surfpoints.html)], [[`BRISK`](https://www.mathworks.com/help/vision/ref/briskpoints.html)], [[`ORB`](https://www.mathworks.com/help/vision/ref/orbpoints.html)], [[`KAZE`](https://www.mathworks.com/help/vision/ref/kazepoints.html)]
 
 ### Function Dependencies
 `apply_binary_mask` <br/>
