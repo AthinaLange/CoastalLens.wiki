@@ -75,7 +75,7 @@
 Frame Rate : 1Hz <br/>
 Cross-shore Distance: between 25m behind origin and 500m offshore <br/>
 Along-shore Locations: Every 50m between -100 and 100m from origin <br/>
-Cross-shore Resolution: both 1m <br/>
+Cross-shore Resolution: 1m <br/>
 Tide level: 1.04 NAVD88m <br/>
 <img src ='https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/define_xtransects_example.png' width="150">
 
