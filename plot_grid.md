@@ -30,7 +30,12 @@
 
 ## Example 1
     plot_grid(Products(1), R.I, R.intrinsics, R.worldPose)
- 
+
+### Example of `plot_grid`
+
+![plot_grid_example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/plot_grid_example.png)
+
+
 
 ## Citation Info 
 github.com/AthinaLange/UAV_automated_rectification <br/>
