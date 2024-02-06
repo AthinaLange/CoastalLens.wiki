@@ -23,6 +23,11 @@ Assumes target coordinates in world coordinates (UTM)
 ### Function Dependencies
 `select_data_from_text_file`
 
+### Example of `select_target_gcp`
+
+![select_target_gcp_example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/seelct_target_gcp_example.png)
+
+
 ## Citation Info 
 github.com/AthinaLange/UAV_automated_rectification <br/>
 Nov 2023; 
