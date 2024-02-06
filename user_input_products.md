@@ -1,6 +1,6 @@
 `user_input_products` returns structure with dimensions needed to construct cBathy-type grids, cross-shore and along-shore transects.
 ## Syntax
-     [Products] = user_input_products
+     [Products] = user_input_products(global_dir)
 ## Description
 
 ### Args
