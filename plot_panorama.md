@@ -36,7 +36,12 @@
     images = imageDatastore(imageDirectory);
     [extrinsics] = get_extrinsics_fd(images, R.intrinsics, mask=R.mask);
     [panorama] = plot_panorama(images, R.intrinsics, extrinsics);
- 
+
+### Example of `plot_panorama`
+
+![plot_panorama_example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/plot_panorama_example.png)
+
+
 
 ## Citation Info 
 github.com/AthinaLange/UAV_automated_rectification <br/>
