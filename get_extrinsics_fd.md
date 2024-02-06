@@ -61,6 +61,15 @@ Allowed feature types: [[`SIFT`](https://www.mathworks.com/help/vision/ref/siftp
     images = imageDatastore(imageDirectory);
     [extrinsics] = get_extrinsics_fd(images, intrinsics, mask = R.mask)
 
+### Example of `get_extrinsics_fd`
+(a) Red: 1st image in DJI_0002.MOV <br/>
+Blue: Last image in DJI_002.MOV <br/>
+Showing matched features between Frame 1 and Frame 62. <br/>
+
+(b): Composite RGB image showing Frame 1 and Frame 62 overlaid in purple and green respectively. <br/>
+Grey region shows agreement between both frames - stable.
+![get_extrinsics_fd_example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/get_extrinsics_fd_example.png)
+
 
 ## Citation Info 
 github.com/AthinaLange/UAV_automated_rectification <br/>
