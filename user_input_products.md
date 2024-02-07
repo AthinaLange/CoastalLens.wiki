@@ -64,7 +64,7 @@
 <td> Cross-/along-shore distance from origin (m). Used for transects. </td></tr>
 
 <tr class="even"><td> </td><td><code>z</code> (double)</td>
-<td> Elevation (m in standard reference f rame). Can be NaN (will be projected to 0), tide level or DEM. </td></tr>
+<td> Elevation (m in standard reference frame). Can be NaN (will be projected to 0), tide level or DEM. </td></tr>
 
 </tbody>
 </table>
