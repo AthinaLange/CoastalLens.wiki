@@ -16,20 +16,25 @@ These can be run independently from each other, but requires the directories and
 
 `save_products.m` will save all the generated data products (rectified images, timestacks, etc) as png's and is an optional code. 
 
+## Demo
+'UAV_rectification_DEMO.m' runs a demo version of the code and can also be used to compare the new algorithm versus the CIRN Stability Control Points method. This method requires stability control points to be visible within the field of view.
+
+Data to test the code is provided in the DATA folder and the video can be downloaded [here](https://drive.google.com/file/d/1Qk1q1i75eXTYNB92fwHlcD6Yg7p0FV_W/view?usp=drive_link). Save this video in DATA/20211215_Torrey_Flight_04/.
+
+
 ### Data Input
 More information is given [here](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/).
 
-Rectified images can be generated with a 'Grid' product.
 
 * timezone of videos (can also select UTC)
 * camera intrinsics from [cameraCalibrator tool](https://www.mathworks.com/help/vision/ref/cameracalibrator-app.html) or in [CIRN format](https://github.com/Coastal-Imaging-Research-Network/CIRN-Quantitative-Coastal-Imaging-Toolbox/wiki/5.-Equation-and-Coordinate-System-Definitions:-Intrinsics) <br/>
 If you have both a distorted and undistorted version, know which to use for which flight.
 * Products you want to generate ([More info](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#Products))
     * origin latitude, longitude and shorenormal angle (deg CW from North)
-* video file prefix (e.g. all DJI images/videos begin with 'DJI_') - limits files that you pull metadata from to only relevant images/videos (OPTIONAL)
-* image/video file extension (set up for image: JPG, PNG and video: MOV, MP4, TS). 
 * [exiftool](https://exiftool.org) installed or metadata .csv file ([More info](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#metadata))
 * Ground control point (GCP) coordinates you want to use (minimum 4) ([More info](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#GCP))
+
+Rectified images can be generated with a 'Grid' product.
 
 ### Data Output
 <table>
