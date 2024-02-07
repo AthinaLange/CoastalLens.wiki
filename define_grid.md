@@ -62,7 +62,7 @@
 <td> Cross-/along-shore resolution (m) </td></tr>
 
 <tr class="even"><td> </td><td><code>z</code> (double)</td>
-<td> Elevation (m in standard reference frame). Can be NaN (will be projected to 0), tide level or DEM. </td></tr>
+<td> Elevation (m in standard reference frame). Can be NaN (will be projected to 0) or DEM. </td></tr>
 
 
 </tbody>
