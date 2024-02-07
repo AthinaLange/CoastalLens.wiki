@@ -1,14 +1,16 @@
 
-## Required input information
+## Required Input Information
 * timezone of videos (can also select UTC)
 * camera intrinsics from [cameraCalibrator tool](https://www.mathworks.com/help/vision/ref/cameracalibrator-app.html) or in [CIRN format](https://github.com/Coastal-Imaging-Research-Network/CIRN-Quantitative-Coastal-Imaging-Toolbox/wiki/5.-Equation-and-Coordinate-System-Definitions:-Intrinsics) <br/>
 If you have both a distorted and undistorted version, know which to use for which flight.
 * Products you want to generate ([See below](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#Products))
     * origin latitude, longitude and shorenormal angle (deg CW from North)
-* video file prefix (e.g. all DJI images/videos begin with 'DJI_') - limits files that you pull metadata from to only relevant images/videos (OPTIONAL)
-* image/video file extension (set up for image: JPG, PNG and video: MOV, MP4, TS). 
 * [exiftool](https://exiftool.org) installed or metadata .csv file ([See below](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#metadata))
 * Ground control point (GCP) coordinates you want to use  ([See below](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#GCP))
+
+### Optional Input Information
+* video file prefix (e.g. all DJI images/videos begin with 'DJI_') - limits files that you pull metadata from to only relevant images/videos 
+* image/video file extension (if different from image: JPG, PNG and video: MOV, MP4, TS). 
 * Feature type method - [[`SIFT`](https://www.mathworks.com/help/vision/ref/siftpoints.html)] (recommended), [[`SURF`](https://www.mathworks.com/help/vision/ref/surfpoints.html)], [[`BRISK`](https://www.mathworks.com/help/vision/ref/briskpoints.html)], [[`ORB`](https://www.mathworks.com/help/vision/ref/orbpoints.html)], [[`KAZE`](https://www.mathworks.com/help/vision/ref/kazepoints.html)]
 
 
@@ -71,18 +73,9 @@ Requires: FileName, CreateData and Duration headers. <br/>
 * CreateDate must be in YYYY:MM:DD HH:MI:SS in timezone you have selected <br/>
 * Duration must be in HH:MM:SS for videos and empty for images. <br/>
 
-See below for an [example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/20201014_SIO_04.csv) of the metadata .csv file. 
+See below for an [example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/DATA/20211215_Torrey/Flight_04/Processed_data/20211215_Torrey_Flight_04.csv) of the metadata .csv file. 
 
-![metadata csv file example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/20201014_SIO_04.png)
-
-
-## File Extension
-If image/video file extension something other than JPG, PNG, MOV, MP4 or TS, please add it to the lists in `input_day_flight_data.m`
-```
-[jpg_id] = find_file_format_id(C, file_format = {'JPG', 'PNG'});
-[mov_id] = find_file_format_id(C, file_format = {'MOV', 'MP4', 'TS'});
-```
-Please submit a pull request or open an issue if you find an additional file extension, to include it in the toolbox. 
+![metadata csv file example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/get_metadata_csv_example.png)
 
 
 ## GCP
@@ -137,3 +130,10 @@ to
 [worldOrientation,worldLocation] = estimateWorldCameraPose(image_gcp, world_gcp, R.intrinsics);
 worldPose = rigid3d(worldOrientation, worldLocation);
 ```
+## File Extension
+If image/video file extension something other than JPG, PNG, MOV, MP4 or TS, please add it to the lists in `input_day_flight_data.m`
+```
+[jpg_id] = find_file_format_id(C, file_format = {'JPG', 'PNG'});
+[mov_id] = find_file_format_id(C, file_format = {'MOV', 'MP4', 'TS'});
+```
+Please submit a pull request or open an issue if you find an additional file extension, to include it in the toolbox. 
