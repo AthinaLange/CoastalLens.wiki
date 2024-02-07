@@ -65,7 +65,7 @@
 <td> Along-shore distance from origin (+ is to the right of the origin looking offshore) (m). </td></tr>
 
 <tr class="even"><td> </td><td><code>z</code> (double)</td>
-<td> Elevation (m in standard reference frame). Can be NaN (will be projected to 0), tide level or DEM. </td></tr>
+<td> Elevation (m in standard reference frame). Can be NaN (will be projected to 0) or DEM. </td></tr>
 
 
 </tbody>
@@ -76,7 +76,6 @@ Frame Rate : 1Hz <br/>
 Cross-shore Distance: between 25m behind origin and 500m offshore <br/>
 Along-shore Locations: Every 50m between -100 and 100m from origin <br/>
 Cross-shore Resolution: 1m <br/>
-Tide level: 1.04 NAVD88m <br/>
 <img src ='https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/define_xtransects_example.png' width="150">
 
 
