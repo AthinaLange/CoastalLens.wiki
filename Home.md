@@ -22,7 +22,7 @@ These can be run independently from each other, but requires the directories and
 Data to test the code is provided in the DATA folder and the video can be downloaded [here](https://drive.google.com/file/d/1Qk1q1i75eXTYNB92fwHlcD6Yg7p0FV_W/view?usp=drive_link). Save this video in DATA/20211215_Torrey_Flight_04/.
 
 
-### Data Input
+## Data Input
 More information is given [here](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/).
 
 
@@ -36,7 +36,7 @@ If you have both a distorted and undistorted version, know which to use for whic
 
 Rectified images can be generated with a 'Grid' product.
 
-### Data Output
+## Data Output
 <table>
 <colgroup>
 <col width="17%" />
