@@ -9,7 +9,7 @@ WHY
 HOW ... Feature Detection and 2D Projective transformation (Panorama approach)
 
 # Workflow
-Main entry point script: [UAV_rectification_v01_2024.m](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/UAV_rectification_v01_2024.m)
+Main entry point script: [UAV_rectification.m](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/UAV_rectification.m)
 
 Within the main script, 4 scripts will be run.  <br/>
 These can be run independently from each other, but requires the directories and days to process that are user-specified at the beginning of the main script. Other scripts (`run_extrinsics.m`, `get_products.m`) require data that is generated and saved in `input_day_flight_data.m`, and won't execute without the data having been previously saved.  <br/>
