@@ -53,6 +53,12 @@
     load(fullfile(odir, 'Processed_data', [oname '_Products.mat']), 'Products)
     save_rectified_image(oname, save_dir, Products)
 
+### Example of `save_rectified_image`
+
+![rectified_image](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/DATA/20211215_Torrey/Flight_04/Rectified_images/Grid/20211215_Torrey_Flight_04_Grid_datetime_06-Feb-2024_23%3A31%3A43_xlim_500_0m_ylim_-200_200m_dx_1m_dy_1m.png)
+![rectified_image2](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/DATA/20211215_Torrey/Flight_04/Rectified_images/Grid/20211215_Torrey_Flight_04_Grid_datetime_06-Feb-2024_23%3A31%3A44_xlim_500_0m_ylim_-200_200m_dx_1m_dy_1m.png)
+
+
 ## Citation Info 
 github.com/AthinaLange/UAV_automated_rectification <br/>
 Jan 2024; 
