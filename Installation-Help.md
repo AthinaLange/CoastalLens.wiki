@@ -4,9 +4,8 @@
 
 For additional installation help, please the following guides based on operating system:
 * [Windows](https://exiftool.org/install.html#Windows)
-* [Mac via Homebrew](https://formulae.brew.sh/formula/exiftool), [Mac via Package](https://exiftool.org/install.html#MacOS)
+* [Mac via Homebrew](https://formulae.brew.sh/formula/exiftool), [Mac via Package](https://exiftool.org/install.html#MacOS) (make sure exiftool is connected to path)
 * [Linux](https://www.geeksforgeeks.org/installing-and-using-exiftool-on-linux/)
-
 
 
 
@@ -16,7 +15,7 @@ For additional installation help, please the following guides based on operating
 
 For additional installation help, please the following guides based on operating system:
 * [Windows](https://phoenixnap.com/kb/ffmpeg-windows)
-* [Mac](https://phoenixnap.com/kb/ffmpeg-mac)
+* [Mac](https://phoenixnap.com/kb/ffmpeg-mac)(make sure ffmpeg is connected to path)
 * [Linux](https://itsfoss.com/ffmpeg/)
 
 
