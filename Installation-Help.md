@@ -15,7 +15,7 @@ For additional installation help, please the following guides based on operating
 
 For additional installation help, please the following guides based on operating system:
 * [Windows](https://phoenixnap.com/kb/ffmpeg-windows)
-* [Mac](https://phoenixnap.com/kb/ffmpeg-mac)(make sure ffmpeg is connected to path)
+* [Mac](https://phoenixnap.com/kb/ffmpeg-mac) (make sure ffmpeg is connected to path)
 * [Linux](https://itsfoss.com/ffmpeg/)
 
 
