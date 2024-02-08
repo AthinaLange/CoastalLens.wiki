@@ -70,6 +70,10 @@
 </table>
 
 ### Example 1
+
+See [Coordinate Description](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Equations-&-Coordinate-System-Definitions#coordinate-system-definitions) for an example of the coordinate definitions.
+
+
 * Offshore cross-shore extent in meters from Origin - grid extended to 700m offshore? -> 700
 * Onshore cross-shore extent in meters from Origin - grid starts at 100m back/onshore from origin -> 100
 * southern alongshore extent in meters from Origin - grid extends 300m south of origin -> 300 (if shorenormal angle < 180deg, assuming East Coast and southern limit is to the right of origin when looking offshore, if shorenormal angle > 180deg, assuming West Coast and southern limit is to the left of origin, looking offshore)
