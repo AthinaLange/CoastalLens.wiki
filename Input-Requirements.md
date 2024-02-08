@@ -30,6 +30,7 @@ Constructing the domain for cBathy-type grids, xTransects and yTransects. <br/>
 * origin longitude (decimal degrees < 180) and 
 * origin shorenormal angle (degrees CW from North, between 0 and 360) 
 * frame rate for each product. Can extract multiple of the same products at different frame rates. 
+* tide level
 
 [Grid](https://github.com/AthinaLange/UAV_automated_rectification/wiki/define_grid):
 * Cross-/Along-shore Extent (m)
@@ -48,7 +49,7 @@ Constructing the domain for cBathy-type grids, xTransects and yTransects. <br/>
 * Along-shore Resolution (m)
 * z elevation - can be empty or DEM (future) (double array)
 
-* tide level
+
 <br/>
 
 Product coordinates are projected into image in `input_day_flight_data` and user is allowed to correct if inaccurate. <br/>
