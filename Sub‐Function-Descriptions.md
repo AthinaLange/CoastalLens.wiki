@@ -39,10 +39,13 @@
 <tr class="even"><td><code>plot_grid</code></td><td>  <code>plot_grid</code> plots grid points on oblique image as specified output from <code>define_grid</code>.</td></tr>
 
 <tr class="odd"><td><code>plot_panorama</code></td><td>  <code>plot_panorama</code> returns a panorama image from image sequence and corresponding extrinsics.</td></tr>
+<tr class="odd"><td><code>plot_rectified_image_rotation</code></td><td> <code>plot_rectified_image_rotation</code> plots the 1st rectified image in world and local coordinates.</td></tr>
 
 <tr class="even"><td><code>plot_xtransects</code></td><td>  <code>plot_xtransects</code> plots cross-shore transects on oblique image as specified output from <code>define_xtransect</code>.</td></tr>
 
 <tr class="odd"><td><code>plot_ytransects</code></td><td>  <code>plot_ytransects</code> plots along-shore transects on oblique image as specified output from <code>define_ytransect</code>.</td></tr>
+
+<tr class="odd"><td><code>save_rectified_image</code></td><td>  <code>save_rectified_image</code> saves the RGB images in Products as PNGs..</td></tr>
 
 <tr class="even"><td><code>select_data_from_text_file</code></td><td>  <code>select_data_from_text_file</code> returns user-selected data from a comma-separated table in a text file.</td></tr>
 
