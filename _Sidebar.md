@@ -22,6 +22,7 @@
    - [load_pointcloud]
    - [plot_grid]
    - [plot_panorama]
+   - [plot_rectified_image_rotation]
    - [plot_xtransects]
    - [plot_ytransects]
    - [save_rectified_image]
@@ -70,6 +71,7 @@
 [detectFeatures]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/detectFeatures
 [get_extrinsics_fd]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/get_extrinsics_fd
 [plot_panorama]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/plot_panorama
+[plot_rectified_image_rotation]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/plot_rectified_image_rotation
 [getCoords]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/getCoords
 [select_data_from_text_file]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/select_data_from_text_file
 [load_pointcloud]: https://github.com/AthinaLange/UAV_automated_rectification/wiki/load_pointcloud
