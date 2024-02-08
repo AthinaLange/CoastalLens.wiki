@@ -34,21 +34,21 @@ Constructing the domain for cBathy-type grids, xTransects and yTransects. <br/>
 [Grid](https://github.com/AthinaLange/UAV_automated_rectification/wiki/define_grid):
 * Cross-/Along-shore Extent (m)
 * Cross-/Along-shore Resolution (m)
-* z elevation - can be empty, tide level, DEM (double array)
+* z elevation - can be empty or DEM (future) (double array)
 
 [xTransect](https://github.com/AthinaLange/UAV_automated_rectification/wiki/define_xtransect):
 * Cross-shore Extent (m)
 * Along-shore Locations of transects (m from origin)
 * Cross-shore Resolution (m)
-* z elevation - can be empty, tide level, DEM (double array)
+* z elevation - can be empty or DEM (future) (double array)
 
 [yTransect](https://github.com/AthinaLange/UAV_automated_rectification/wiki/define_ytransect):
 * Along-shore Extent (m)
 * Cross-shore Locations of transects (m from origin)
 * Along-shore Resolution (m)
-* z elevation - can be empty, tide level, DEM (double array)
+* z elevation - can be empty or DEM (future) (double array)
 
-
+* tide level
 <br/>
 
 Product coordinates are projected into image in `input_day_flight_data` and user is allowed to correct if inaccurate. <br/>
