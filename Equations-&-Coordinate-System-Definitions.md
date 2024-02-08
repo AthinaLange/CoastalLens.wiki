@@ -1,5 +1,6 @@
 # Coordinate System Definitions
 
+Using a rotation North-East-Down (NED) coordinate system. <br/>
 `+x` is looking offshore of the origin
 `+y` is looking to the right of the origin
 The shorenormal angle is defined CW from North.
