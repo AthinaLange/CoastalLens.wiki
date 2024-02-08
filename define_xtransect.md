@@ -16,6 +16,8 @@
 </table>
  Angle: Shorenormal angle of the locally defined grid (CW from North)
 
+See [Coordinate Description](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Equations-&-Coordinate-System-Definitions#coordinate-system-definitions) for an example of the coordinate definitions.
+
 ### Returns 
 <table>
 <colgroup>
