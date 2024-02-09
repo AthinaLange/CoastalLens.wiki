@@ -13,7 +13,8 @@ If you have both a distorted and undistorted version, know which to use for whic
 * image/video file extension (if different from image: JPG, PNG and video: MOV, MP4, TS). 
 * Feature type method - [[`SIFT`](https://www.mathworks.com/help/vision/ref/siftpoints.html)] (recommended), [[`SURF`](https://www.mathworks.com/help/vision/ref/surfpoints.html)], [[`BRISK`](https://www.mathworks.com/help/vision/ref/briskpoints.html)], [[`ORB`](https://www.mathworks.com/help/vision/ref/orbpoints.html)], [[`KAZE`](https://www.mathworks.com/help/vision/ref/kazepoints.html)]
 
-Here is the input information required for the DEMO version. We recommend setting up some sort of table to keep track of all the relevant information for every drone flight you do. <br/>
+Here is the input information required for the DEMO version. We recommend making a similar table to keep track of all the necessary information for your own drone flights. <br/>
+
 Flight information: 
 ![Example_input_file](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/Flight_info_sheet.png)
 
