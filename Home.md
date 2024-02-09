@@ -22,6 +22,7 @@ These can be run independently from each other, but requires the directories and
 Data to test the code is provided in the DATA folder and the video can be downloaded [here](https://drive.google.com/file/d/1Qk1q1i75eXTYNB92fwHlcD6Yg7p0FV_W/view?usp=drive_link) (716MB). Save this video in DATA/20211215_Torrey/Flight_04/.
 
 Here is the input information required for the DEMO version. We recommend making a similar table to keep track of all the necessary information for your own drone flights.  <br/>
+
 Flight information: 
 ![Example_input_file](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/Flight_info_sheet.png)
 
