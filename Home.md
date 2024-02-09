@@ -16,11 +16,14 @@ These can be run independently from each other, but requires the directories and
 
 `save_products.m` will save all the generated data products (rectified images, timestacks, etc) as png's and is an optional code. 
 
-## Demo
-'UAV_rectification_DEMO.m' runs a demo version of the code and can also be used to compare the new algorithm versus the CIRN Stability Control Points method. This method requires stability control points to be visible within the field of view.
+## Demo / Getting Started
+'UAV_rectification_DEMO.m' runs a demo version of the code and can also be used to compare the new algorithm versus the CIRN Stability Control Points method. This method requires stability control points to be visible within the field of view. 
 
-Data to test the code is provided in the DATA folder and the video can be downloaded [here](https://drive.google.com/file/d/1Qk1q1i75eXTYNB92fwHlcD6Yg7p0FV_W/view?usp=drive_link). Save this video in DATA/20211215_Torrey_Flight_04/.
+Data to test the code is provided in the DATA folder and the video can be downloaded [here](https://drive.google.com/file/d/1Qk1q1i75eXTYNB92fwHlcD6Yg7p0FV_W/view?usp=drive_link) (716MB). Save this video in DATA/20211215_Torrey/Flight_04/.
 
+See [DEMO_info.csv]() for relevant input information. We recommend making a similar table to keep track of all the necessary information for your own drone flights. 
+
+User prompts/direction is printed in the Command Window. 
 
 ## Data Input
 More information is given [here](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/).
