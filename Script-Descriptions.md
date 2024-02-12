@@ -26,7 +26,7 @@
 </tr>
 <tr class="odd">
 <td><code>run_extrinsics</code></td>
-<td><code>run_extrinsics</code> returns the 2D projective transformation of the image to prove image stabilization through flight. </td>
+<td><code>run_extrinsics</code> returns the 2D projective transformation of the image to improve image stabilization through flight. </td>
 </tr>
 <tr class="even">
 <td><code>get_products</code></td>
