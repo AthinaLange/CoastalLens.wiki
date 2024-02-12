@@ -23,28 +23,28 @@ Data to test the code is provided in the DATA folder and the video can be downlo
 Here is the input information required for the DEMO version. We recommend making a similar table to keep track of all the necessary information for your own drone flights.  <br/>
 
 Flight information: 
-![Example_input_file](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/Flight_info_sheet.png)
+![Example_input_file](https://github.com/AthinaLange/CoastalLens/blob/main/docs/Flight_info_sheet.png)
 
 Origin information:
-![Example_origin_file](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/Origin_Info_sheet.png)
+![Example_origin_file](https://github.com/AthinaLange/CoastalLens/blob/main/docs/Origin_Info_sheet.png)
 
 Products information:
-![Example_products_file](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/Products_Info_sheet.png)
+![Example_products_file](https://github.com/AthinaLange/CoastalLens/blob/main/docs/Products_Info_sheet.png)
 
 
 User prompts/direction is printed in the Command Window. 
 
 ## Data Input
-More information is given [here](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/).
+More information is given [here](https://github.com/AthinaLange/CoastalLens/wiki/Input-Requirements/).
 
 
 * timezone of videos (can also select UTC)
 * camera intrinsics from [cameraCalibrator tool](https://www.mathworks.com/help/vision/ref/cameracalibrator-app.html) or in [CIRN format](https://github.com/Coastal-Imaging-Research-Network/CIRN-Quantitative-Coastal-Imaging-Toolbox/wiki/5.-Equation-and-Coordinate-System-Definitions:-Intrinsics) <br/>
 If you have both a distorted and undistorted version, know which to use for which flight.
-* Products you want to generate ([More info](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#Products))
+* Products you want to generate ([More info](https://github.com/AthinaLange/CoastalLens/wiki/Input-Requirements/#Products))
     * origin latitude, longitude and shorenormal angle (deg CW from North)
-* [exiftool](https://exiftool.org) installed or metadata .csv file ([More info](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#metadata))
-* Ground control point (GCP) coordinates you want to use (minimum 4) ([More info](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#GCP))
+* [exiftool](https://exiftool.org) installed or metadata .csv file ([More info](https://github.com/AthinaLange/CoastalLens/wiki/Input-Requirements/#metadata))
+* Ground control point (GCP) coordinates you want to use (minimum 4) ([More info](https://github.com/AthinaLange/CoastalLens/wiki/Input-Requirements/#GCP))
 
 Rectified images can be generated with a 'Grid' product.
 
