@@ -38,7 +38,7 @@ A feature detection and matching algorithm is applied to obtain the projective t
 <td> mask over ocean region (same dimension as I) - used to speed up computational time</td></tr>
 
 <tr class="odd"><td> </td><td><code>feature_method</code>(string) (optional) </td>
-<td> feature type to use in feature detection algorithm (default: `SIFT`, must be `SIFT`, `SURF`, `BRISK`, `ORB`, `KAZE`)</td></tr>
+<td> feature type to use in feature detection algorithm (default: `SIFT`, must be `SIFT`, `BRISK`, `ORB`, `KAZE`)</td></tr>
 
 
 </tbody>
@@ -60,7 +60,7 @@ A feature detection and matching algorithm is applied to obtain the projective t
 <td> mask over ocean region (same dimension as I) - used to speed up computational time (optional) </td></tr>
 
 <tr class="odd"><td> </td><td><code>feature_method</code>(string)</td>
-<td> feature type to use in feature detection algorithm (default: `SIFT`, must be `SIFT`, `SURF`, `BRISK`, `ORB`, `KAZE`) (optional) </td></tr>
+<td> feature type to use in feature detection algorithm (default: `SIFT`, must be `SIFT`, `BRISK`, `ORB`, `KAZE`) (optional) </td></tr>
 
 <tr class="odd"><td> </td><td><code>frameRate</code>(double)</td>
 <td> frame rate of extrinsics (Hz)</td></tr>
@@ -83,7 +83,7 @@ For each extraction frame rate:
     * find matching features between current frame and previous frame
     * find projective 2D transformation of current frame
 
-Allowed feature types: [[`SIFT`](https://www.mathworks.com/help/vision/ref/siftpoints.html)] (recommended), [[`SURF`](https://www.mathworks.com/help/vision/ref/surfpoints.html)], [[`BRISK`](https://www.mathworks.com/help/vision/ref/briskpoints.html)], [[`ORB`](https://www.mathworks.com/help/vision/ref/orbpoints.html)], [[`KAZE`](https://www.mathworks.com/help/vision/ref/kazepoints.html)]
+Allowed feature types: [[`SIFT`](https://www.mathworks.com/help/vision/ref/siftpoints.html)] (recommended), , [[`BRISK`](https://www.mathworks.com/help/vision/ref/briskpoints.html)], [[`ORB`](https://www.mathworks.com/help/vision/ref/orbpoints.html)], [[`KAZE`](https://www.mathworks.com/help/vision/ref/kazepoints.html)]
 
 ### Function Dependencies
 `get_extrinsics_fd` <br/>
