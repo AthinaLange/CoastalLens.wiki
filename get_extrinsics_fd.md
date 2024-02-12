@@ -2,9 +2,9 @@
 
 ## Syntax
     [extrinsics] = get_extrinsics_fd(images, intrinsic)
-    [extrinsics] = get_extrinsics_fd(images, intrinsics, Method = 'SURF')
+    [extrinsics] = get_extrinsics_fd(images, intrinsics, Method = 'SIFT')
     [extrinsics] = get_extrinsics_fd(images, intrinsics, mask = R.mask)
-    [extrinsics] = get_extrinsics_fd(images, intrinsics, Method = 'SURF', mask = R.mask)
+    [extrinsics] = get_extrinsics_fd(images, intrinsics, Method = 'SIFT', mask = R.mask)
 
 
 ## Description
@@ -46,7 +46,7 @@
 </table>
 
 
-Allowed feature types: [[`SIFT`](https://www.mathworks.com/help/vision/ref/siftpoints.html)] (recommended), [[`SURF`](https://www.mathworks.com/help/vision/ref/surfpoints.html)], [[`BRISK`](https://www.mathworks.com/help/vision/ref/briskpoints.html)], [[`ORB`](https://www.mathworks.com/help/vision/ref/orbpoints.html)], [[`KAZE`](https://www.mathworks.com/help/vision/ref/kazepoints.html)]
+Allowed feature types: [[`SIFT`](https://www.mathworks.com/help/vision/ref/siftpoints.html)] (recommended), [[`BRISK`](https://www.mathworks.com/help/vision/ref/briskpoints.html)], [[`ORB`](https://www.mathworks.com/help/vision/ref/orbpoints.html)], [[`KAZE`](https://www.mathworks.com/help/vision/ref/kazepoints.html)]
 
 ### Function Dependencies
 `apply_binary_mask` <br/>
@@ -69,7 +69,7 @@ Showing matched features between Frame 1 and Frame 62. <br/>
 (b): Composite RGB image showing Frame 1 and Frame 62 overlaid in green and purple respectively. <br/>
 Grey region shows agreement between both frames - stable.
 
-![get_extrinsics_fd_example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/get_extrinsics_fd_example.png)
+![get_extrinsics_fd_example](https://github.com/AthinaLange/CoastalLens/blob/main/docs/get_extrinsics_fd_example.png)
 
 
 ## Citation Info 
