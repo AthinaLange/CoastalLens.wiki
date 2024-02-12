@@ -1,5 +1,6 @@
-`input_day_flight_data` returns all user-specified required input data for the UAV_automated_rectification toolbox. 
+`input_day_flight_data` returns all user-specified required input data for CoastalLens. 
 
+Requires user input for each day and flight to process. This code requires user input about the video timezone, camera intrinsics, the Products to be generated (e.g. Grid/Rectified Image, xTransect or yTransect), and the ground control points to determine the camera world position (via GPS points or pointcloud). User can load in pre-set values for the day relevant information from a configuration file (see 1st table in [Returns](https://github.com/AthinaLange/CoastalLens/wiki/input_day_flight_data#returns) for required information). This is useful if similar UAV missions are flown repeatedly at the same location. The `R` structure (2nd table) must still be completed for every flight. 
 
 ## Description
 ### Inputs
@@ -131,6 +132,18 @@ Returned for every flight (stored in `*_IOEO.mat`):
 `define_xtransect` <br/>
 `plot_transect` <br/>
 `define_ytransect` <br/>
+
+## Example 1
+Here is the input information required for the DEMO version. We recommend making a similar table to keep track of all the necessary information for your own drone flights.  <br/>
+
+Flight information: 
+![Example_input_file](https://github.com/AthinaLange/CoastalLens/blob/main/docs/Flight_info_sheet.png)
+
+Origin information:
+![Example_origin_file](https://github.com/AthinaLange/CoastalLens/blob/main/docs/Origin_Info_sheet.png)
+
+Products information:
+![Example_products_file](https://github.com/AthinaLange/CoastalLens/blob/main/docs/Products_Info_sheet.png)
 
 ## Citation Info 
 github.com/AthinaLange/UAV_automated_rectification <br/>
