@@ -1,5 +1,7 @@
 `get_products` returns extracted image pixel for coordinates of Products and saves Timex, Brightest and Darkest image products.
 
+The image pixels corresponding to the Products points are obtained. These image pixels are extracted from every image frame after the appropriate projective transformation is applied.
+
 ## Description
 ### Inputs
 <table>
