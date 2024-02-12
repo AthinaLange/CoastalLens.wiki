@@ -3,10 +3,10 @@
 * timezone of videos (can also select UTC)
 * camera intrinsics from [cameraCalibrator tool](https://www.mathworks.com/help/vision/ref/cameracalibrator-app.html) or in [CIRN format](https://github.com/Coastal-Imaging-Research-Network/CIRN-Quantitative-Coastal-Imaging-Toolbox/wiki/5.-Equation-and-Coordinate-System-Definitions:-Intrinsics) <br/>
 If you have both a distorted and undistorted version, know which to use for which flight.
-* Products you want to generate ([See below](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#Products))
+* Products you want to generate ([See below](https://github.com/AthinaLange/CoastalLens/wiki/Input-Requirements/#Products))
     * origin latitude, longitude and shorenormal angle (deg CW from North)
-* [exiftool](https://exiftool.org) installed or metadata .csv file ([See below](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#metadata))
-* Ground control point (GCP) coordinates you want to use  ([See below](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#GCP))
+* [exiftool](https://exiftool.org) installed or metadata .csv file ([See below](https://github.com/AthinaLange/CoastalLens/wiki/Input-Requirements/#metadata))
+* Ground control point (GCP) coordinates you want to use  ([See below](https://github.com/AthinaLange/CoastalLens/wiki/Input-Requirements/#GCP))
 
 ### Optional Input Information
 * video file prefix (e.g. all DJI images/videos begin with 'DJI_') - limits files that you pull metadata from to only relevant images/videos 
@@ -18,13 +18,13 @@ If you have both a distorted and undistorted version, know which to use for whic
 Here is the input information required for the DEMO version. We recommend making a similar table to keep track of all the necessary information for your own drone flights. <br/>
 
 Flight information: 
-![Example_input_file](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/Flight_info_sheet.png)
+![Example_input_file](https://github.com/AthinaLange/CoastalLens/blob/main/docs/Flight_info_sheet.png)
 
 Origin information:
-![Example_origin_file](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/Origin_Info_sheet.png)
+![Example_origin_file](https://github.com/AthinaLange/CoastalLens/blob/main/docs/Origin_Info_sheet.png)
 
 Products information:
-![Example_products_file](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/Products_Info_sheet.png)
+![Example_products_file](https://github.com/AthinaLange/CoastalLens/blob/main/docs/Products_Info_sheet.png)
 ***
 
 
@@ -43,18 +43,18 @@ Constructing the domain for cBathy-type grids, xTransects and yTransects. <br/>
 * frame rate for each product. Can extract multiple of the same products at different frame rates. 
 * tide level
 
-[Grid](https://github.com/AthinaLange/UAV_automated_rectification/wiki/define_grid):
+[Grid](https://github.com/AthinaLange/CoastalLens/wiki/define_grid):
 * Cross-/Along-shore Extent (m)
 * Cross-/Along-shore Resolution (m)
 * z elevation - can be empty or DEM (future) (double array)
 
-[xTransect](https://github.com/AthinaLange/UAV_automated_rectification/wiki/define_xtransect):
+[xTransect](https://github.com/AthinaLange/CoastalLens/wiki/define_xtransect):
 * Cross-shore Extent (m)
 * Along-shore Locations of transects (m from origin)
 * Cross-shore Resolution (m)
 * z elevation - can be empty or DEM (future) (double array)
 
-[yTransect](https://github.com/AthinaLange/UAV_automated_rectification/wiki/define_ytransect):
+[yTransect](https://github.com/AthinaLange/CoastalLens/wiki/define_ytransect):
 * Along-shore Extent (m)
 * Cross-shore Locations of transects (m from origin)
 * Along-shore Resolution (m)
@@ -85,9 +85,9 @@ Requires: FileName, CreateData and Duration headers. <br/>
 * CreateDate must be in YYYY:MM:DD HH:MI:SS in timezone you have selected <br/>
 * Duration must be in HH:MM:SS for videos and empty for images. <br/>
 
-See below for an [example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/DATA/20211215_Torrey/Flight_04/Processed_data/20211215_Torrey_Flight_04.csv) of the metadata .csv file. 
+See below for an [example](https://github.com/AthinaLange/CoastalLens/blob/main/DATA/20211215_Torrey/Flight_04/Processed_data/20211215_Torrey_Flight_04.csv) of the metadata .csv file. 
 
-![metadata csv file example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/get_metadata_csv_example.png)
+![metadata csv file example](https://github.com/AthinaLange/CoastalLens/blob/main/docs/get_metadata_csv_example.png)
 
 
 ## GCP
@@ -115,20 +115,20 @@ Your data can have multiple output formats:
 
 See example below:
 
-<img src="https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/NOAA_LIDAR_outputs.png" width="500">
+<img src="https://github.com/AthinaLange/CoastalLens/blob/main/docs/NOAA_LIDAR_outputs.png" width="500">
 
 You will receive an email where you can download the `.las` file and save it to your `DATA` folder. 
 
 ### GPS coordinates in text file
 These points can be targets that have been GPS'd in the field (same as the GCP points in the [CIRN QCIT](https://github.com/Coastal-Imaging-Research-Network/CIRN-Quantitative-Coastal-Imaging-Toolbox/wiki/3.-Script-Descriptions:-B_gcpSelection)) OR known buildings/objects that are fixed and have GPS'd before. <br/>
-GCP world coordinates can be obtained from a comma-separated text file (example saved as [`GCP_coordinates.txt`](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/DATA/20211215_Torrey/GCP_coordinates.txt)) and user-selection. <br/>
+GCP world coordinates can be obtained from a comma-separated text file (example saved as [`GCP_coordinates.txt`](https://github.com/AthinaLange/CoastalLens/blob/main/DATA/20211215_Torrey/GCP_coordinates.txt)) and user-selection. <br/>
 1. User selects the .txt file where coordinates are stored. 
 2. User selects the GCP coordinates that were chosen. 
 
 GCP coordinates must be given as #, Eastings, Northings, Elevation. <br/>
 When selecting GCP in the image, please do it in sequential order of the text file (e.g click GCP in order # 1,4,6,7, not in order # 1,7,6,4)
 
-<img src="https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/select_target_gcp_example.png" width="1000">
+<img src="https://github.com/AthinaLange/CoastalLens/blob/main/docs/select_target_gcp_example.png" width="1000">
 
 
 ### MATLAB v2022a or lower
