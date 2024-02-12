@@ -79,5 +79,5 @@
 [select_pcshow_point]: https://github.com/AthinaLange/CoastalLens/wiki/select_pcshow_point
 [save_rectified_image]: https://github.com/AthinaLange/CoastalLens/wiki/save_rectified_image
 [Coordinate System Definitions]: https://github.com/AthinaLange/CoastalLens/wiki/Coordinate-System-Definitions
-[Installation Help]: https://github.com/AthinaLange/CoastalLensn/wiki/Installation-Help
+[Installation Help]: https://github.com/AthinaLange/CoastalLens/wiki/Installation-Help
 [References]: https://github.com/AthinaLange/CoastalLens/wiki/references
