@@ -78,7 +78,7 @@ Frame Rate : 1Hz <br/>
 Cross-shore Distance: between 25m behind origin and 500m offshore <br/>
 Along-shore Locations: Every 50m between -100 and 100m from origin <br/>
 Cross-shore Resolution: 1m <br/>
-<img src ='https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/define_xtransects_example.png' width="150">
+<img src ='https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/define_xtransects_example.png' width="500">
 
 
 ## Citation Info 
