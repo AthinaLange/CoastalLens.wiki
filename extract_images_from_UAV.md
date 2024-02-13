@@ -42,7 +42,7 @@ For each extraction frame rate:
 `combine_images`
 
 ## Citation Info 
-github.com/AthinaLange/UAV_automated_rectification <br/>
+github.com/AthinaLange/CoastalLens <br/>
 Sept 2023; 
 
 
