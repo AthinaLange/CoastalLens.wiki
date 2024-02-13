@@ -90,6 +90,6 @@ Allowed feature types: [[`SIFT`](https://www.mathworks.com/help/vision/ref/siftp
 `plot_panorama`
 
 ## Citation Info 
-github.com/AthinaLange/UAV_automated_rectification <br/>
+github.com/AthinaLange/CoastalLens <br/>
 Jan 2024; 
 
