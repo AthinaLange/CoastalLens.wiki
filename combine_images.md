@@ -34,7 +34,7 @@
     combine_images(data_files, imageDirectory = 'DATA/20211215_Torrey/Flight_04/images_1Hz')
 
 ## Citation Info 
-github.com/AthinaLange/UAV_automated_rectification <br/>
+github.com/AthinaLange/CoastalLens <br/>
 Nov 2023; 
 
 
