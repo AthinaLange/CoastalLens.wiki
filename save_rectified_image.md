@@ -60,7 +60,6 @@ Frame Rate : 1Hz <br/>
 Cross-shore Distance: between 0m (at origin) and 500m offshore <br/>
 Along-shore Distance: between -200m and 200m from origin <br/>
 Cross-/Along-shore Resolution: 1m <br/>
-Tide level: 1.04 NAVD88m <br/>
 
 ![rectified_image](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/DATA/20211215_Torrey/Flight_04/Rectified_images/Grid/20211215_Torrey_Flight_04_Grid_datetime_06-Feb-2024_23%3A31%3A43_xlim_500_0m_ylim_-200_200m_dx_1m_dy_1m.png)
 
@@ -69,7 +68,6 @@ Frame Rate : 1Hz <br/>
 Cross-shore Distance: between 0m (at origin) and 500m offshore <br/>
 Along-shore Locations: 0m (at origin) <br/>
 Cross-shore Resolution: 1m <br/>
-Tide level: 1.04 NAVD88m <br/>
 
 ![xTransect](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/DATA/20211215_Torrey/Flight_04/Rectified_images/20211215_Torrey_Flight_04_xTransect_datetime_06-Feb-2024_23%3A31%3A43_frameRate_1Hz_xlim_-500_0m_y_0m_dx_1m.png)
 
@@ -78,7 +76,6 @@ Frame Rate : 1Hz <br/>
 Along-shore Distance: between -200m and 200m from origin <br/>
 Cross-shore Locations: 200m (offshore of origin) <br/>
 Cross-shore Resolution: 1m <br/>
-Tide level: 1.04 NAVD88m <br/>
 
 ![rectified_image](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/DATA/20211215_Torrey/Flight_04/Rectified_images/20211215_Torrey_Flight_04_yTransect_datetime_06-Feb-2024_23%3A31%3A43_frameRate_1Hz_ylim_-200_200m_x_200m_dy_1m.png)
 
