@@ -4,7 +4,7 @@
 - [Script Descriptions]
    - [input_day_flight_data]
    - [extract_images_from_UAV]
-   - [run_extrinsics]
+   - [stabilize_video]
    - [get_products]
    - [save_products]
 - [Sub-Function Descriptions]
@@ -46,7 +46,7 @@
 [Script Descriptions]: https://github.com/AthinaLange/CoastalLens/wiki/Script-Descriptions
 [input_day_flight_data]: https://github.com/AthinaLange/CoastalLens/wiki/input_day_flight_data
 [extract_images_from_UAV]: https://github.com/AthinaLange/CoastalLens/wiki/extract_images_from_UAV
-[run_extrinsics]: https://github.com/AthinaLange/CoastalLens/wiki/run_extrinsics
+[stabilize_video]: https://github.com/AthinaLange/CoastalLens/wiki/stabilize_video
 [get_products]: https://github.com/AthinaLange/CoastalLens/wiki/get_products
 [save_products]: https://github.com/AthinaLange/CoastalLens/wiki/save_products
 
