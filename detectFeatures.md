@@ -29,7 +29,7 @@
 </tbody>
 </table>
 
-Allowed feature types: `SIFT`, `SURF`, `BRISK`, `ORB`, `KAZE`
+Allowed feature types: `SIFT`, `BRISK`, `ORB`, `KAZE`
 
 ## Example 1
     I = imread('DATA/20211215_Torrey/Flight_04/Processed_data/undistortImage.png');
