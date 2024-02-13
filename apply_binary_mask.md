@@ -40,5 +40,5 @@
 ![select_ocean_mask_example](https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/select_ocean_mask.png)
 
 ## Citation Info 
-github.com/AthinaLange/UAV_automated_rectification <br/>
+github.com/AthinaLange/CoastalLens <br/>
 Nov 2023; 
