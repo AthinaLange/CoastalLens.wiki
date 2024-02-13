@@ -78,5 +78,5 @@ Along-shore Resolution: 1m <br/>
 <img src ='https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/define_ytransects_example.png' width="150">
 
 ## Citation Info 
-github.com/AthinaLange/UAV_automated_rectification <br/>
+github.com/AthinaLange/CoastalLens <br/>
 Jan 2024;
