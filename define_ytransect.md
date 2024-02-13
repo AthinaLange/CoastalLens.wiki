@@ -75,7 +75,7 @@ Frame Rate : 1Hz <br/>
 Along-shore Distance: 200m on either side of origin <br/>
 Cross-shore Locations: at 50, 100 and 200m offshore of origin <br/>
 Along-shore Resolution: 1m <br/>
-<img src ='https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/define_ytransects_example.png' width="150">
+<img src ='https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/define_ytransects_example.png' width="500">
 
 ## Citation Info 
 github.com/AthinaLange/CoastalLens <br/>
