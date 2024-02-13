@@ -75,8 +75,7 @@ Frame Rate : 1Hz <br/>
 Cross-shore Distance: between 25m behind origin and 500m offshore <br/>
 Along-shore Distance: 200m on either side of origin <br/>
 Cross-shore and Along-shore Resolution: both 1m <br/>
-Tide level: 1.04 NAVD88m <br/>
-<img src ='https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/define_grid_example.png' width="150">
+<img src ='https://github.com/AthinaLange/UAV_automated_rectification/blob/main/docs/define_grid_example.png' width="500">
 
 
 
