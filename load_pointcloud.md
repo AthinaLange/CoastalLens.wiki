@@ -22,7 +22,7 @@ Requires: Lidar Toolbox
 See [LiDAR/SfM Info](https://github.com/AthinaLange/UAV_automated_rectification/wiki/Input-Requirements/#lidarsfm) for help on how to download a LiDAR survey from[ NOAA: Data Access Viewer](https://coast.noaa.gov/dataviewer/#/lidar/search/).
 
 ## Citation Info 
-github.com/AthinaLange/UAV_automated_rectification <br/>
+github.com/AthinaLange/CoastalLens <br/>
 Nov 2023; 
 
 
