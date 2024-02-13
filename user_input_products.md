@@ -83,5 +83,5 @@ See [Coordinate Description](https://github.com/AthinaLange/UAV_automated_rectif
 * cross-shore locations of transects in meters from Origin - can be either comma-separated list (100, 200, 300) or array ([100: 100:300]) - assuming only looking offshore of origin
 
 ## Citation Info 
-github.com/AthinaLange/UAV_automated_rectification <br/>
+github.com/AthinaLange/CoastalLens <br/>
 Jan 2024;
