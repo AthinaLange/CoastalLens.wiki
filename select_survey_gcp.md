@@ -59,7 +59,7 @@ After user is happy with point, will return to (a) and process repeats for all g
 
 
 ## Citation Info 
-github.com/AthinaLange/UAV_automated_rectification <br/>
+github.com/AthinaLange/CoastalLens <br/>
 Nov 2023; 
 
 
