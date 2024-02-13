@@ -39,5 +39,5 @@ Initial undistorted frame is plotted (a). Zoom into 1st GCP point (b) and click 
 
 
 ## Citation Info 
-github.com/AthinaLange/UAV_automated_rectification <br/>
+github.com/AthinaLange/CoastalLens <br/>
 Nov 2023; 
