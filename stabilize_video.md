@@ -1,4 +1,4 @@
-`run_extrinsics` returns the 2D projective transformation of the image to improve image stabilization through flight.
+`stabilize_video` returns the 2D projective transformation of the image to improve image stabilization through flight.
 
 A feature detection and matching algorithm is applied to obtain the projective transformation of subsequent images. An optional mask (defined in `input_day_flight_data`) is applied to all images to reduce processing time of the feature detection algorithm. By default, the algorithm chooses scale invariant feature transform (`SIFT`) features, but a number of other features are allowed. The unique pairs of matching features in subsequent images are used to estimate the 2D geometric transformation that maps the most matching features using the M-estimator sample consensus (`MSAC`) algorithm to best exclude outliers (this helps avoid any bad matched features). The use of projective transformations allows for good estimates to be obtained even in cases of large azimuthal drift of the UAV. 
 
@@ -83,7 +83,7 @@ For each extraction frame rate:
     * find matching features between current frame and previous frame
     * find projective 2D transformation of current frame
 
-Allowed feature types: [[`SIFT`](https://www.mathworks.com/help/vision/ref/siftpoints.html)] (recommended), , [[`BRISK`](https://www.mathworks.com/help/vision/ref/briskpoints.html)], [[`ORB`](https://www.mathworks.com/help/vision/ref/orbpoints.html)], [[`KAZE`](https://www.mathworks.com/help/vision/ref/kazepoints.html)]
+Allowed feature types: [[`SIFT`](https://www.mathworks.com/help/vision/ref/siftpoints.html)] (recommended), [[`BRISK`](https://www.mathworks.com/help/vision/ref/briskpoints.html)], [[`ORB`](https://www.mathworks.com/help/vision/ref/orbpoints.html)], [[`KAZE`](https://www.mathworks.com/help/vision/ref/kazepoints.html)]
 
 ### Function Dependencies
 `get_extrinsics_fd` <br/>
