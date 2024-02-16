@@ -1,6 +1,7 @@
 `plot_panorama` returns a panorama image from image sequence and corresponding extrinsics.
 ## Syntax
      [panorama] = plot_panorama(images, intrinsics, extrinsics)
+     [panorama] = plot_panorama(images, intrinsics, extrinsics, extract_Hz = 2)
 ## Description
 
 ### Args
@@ -15,6 +16,12 @@
 <td> camera intrinsics as calibrated in the cameraCalibrator tool</td></tr>
 <tr class="odd"><td><code>extrinsics</code> (projtform2d)</td>
 <td> [1 x m] projection for m images</td></tr>
+<tr class="even"><td><code>varargin:</code></td>
+<td></td></tr>
+
+<tr class="odd"><td><code>extract_Hz</code> (double)</td>
+<td>extraction frame rate - used to only plot every 30sec of data (Hz).
+ </td></tr>
 
 </tbody>
 </table>
