@@ -35,7 +35,7 @@ The image pixels corresponding to the Products points are obtained. These image 
 <td> [1 x m] datetime of images at various extraction rates in UTC </td></tr>
 <tr class="odd"><td> </td>
 <td><code>extrinsics_2d</code>(projtform2d)</td>
-<td> [1 x m] 2d projective transformation of m images. </td>
+<td> [1 x m] 2d projective transformation of m images (with respect to 1st frame). </td>
 </tr>
 
   
