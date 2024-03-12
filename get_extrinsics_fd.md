@@ -40,7 +40,7 @@
 <tbody>
 
 <tr class="odd"><td><code>extrinsics</code> (array)</td>
-<td> [1 x m] 2D projective transformation between subsequent frames </td></tr>
+<td> [1 x m] 2D projective transformation from 1st frame (as determined between subsequent frames) </td></tr>
 
 </tbody>
 </table>
