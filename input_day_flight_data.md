@@ -2,6 +2,9 @@
 
 Requires user input for each day and flight to process. This code requires user input about the video timezone, camera intrinsics, the Products to be generated (e.g. Grid/Rectified Image, xTransect or yTransect), and the ground control points to determine the camera world position (via GPS points or pointcloud). User can load in pre-set values for the day relevant information from a configuration file (see 1st table in [Returns](https://github.com/AthinaLange/CoastalLens/wiki/input_day_flight_data#returns) for required information). This is useful if similar UAV missions are flown repeatedly at the same location. The `R` structure (2nd table) must still be completed for every flight. 
 
+### Potential Errors
+The worldPose estimation from GCPs might require a few attempts to obtain the optimal distribution of GCPs required.
+
 ## Description
 ### Inputs
 <table>
